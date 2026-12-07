@@ -395,3 +395,13 @@ table.spec td{color:var(--steel)}
 @media(max-width:700px){
   .nav .brand{font-size:0;gap:0}
 }
+.onpage{border-top:1px solid var(--edge);border-bottom:1px solid var(--edge);background:var(--panel-2);padding:14px 0}
+.onpage p{margin:4px 0;font-size:.92rem}
+.onpage a{margin-right:14px;white-space:nowrap}
+.manual-foot{padding:28px 0}
+.manual-foot .iffails{margin:0 0 16px}
+.pathnav{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.pathnav a{background:var(--panel-2);border:1px solid var(--edge);border-radius:var(--radius-sm);padding:10px 16px}
+.setup-path ol{padding-left:1.2em;line-height:1.9}
+.trouble-list details{border:1px solid var(--edge);border-radius:var(--radius-sm);padding:12px 16px;margin:10px 0}
+.trouble-list summary{cursor:pointer;font-weight:600}

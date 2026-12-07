@@ -3,7 +3,8 @@
     epson: {
       name: "Epson",
       locales: true,
-      pages: ["", "compatible-projectors/", "guide/", "guide/dashboard/", "guide/getting-started/", "guide/home-assistant-dashboard/", "guide/home-automation/", "guide/languages/", "guide/lens/", "guide/maintenance/", "guide/picture/", "guide/remote/", "guide/scenes/", "guide/settings/", "help/", "highlights/", "pricing/"]
+      english: ["guide/troubleshooting/", "iprojection-alternative/", "pjlink/", "smart-home/", "web-control-password/"],
+      pages: ["", "compatible-projectors/", "guide/", "guide/dashboard/", "guide/getting-started/", "guide/home-assistant-dashboard/", "guide/home-automation/", "guide/languages/", "guide/lens/", "guide/maintenance/", "guide/picture/", "guide/remote/", "guide/scenes/", "guide/settings/", "guide/troubleshooting/", "help/", "highlights/", "iprojection-alternative/", "pjlink/", "pricing/", "smart-home/", "web-control-password/"]
     },
     jvc: {
       name: "JVC D-ILA",
@@ -40,7 +41,8 @@
       var saved = read("lang");
       if (saved && saved !== "en") locale = saved;
     }
-    var prefix = APPS[app].locales && locale ? "/" + locale : "";
+    var plain = (APPS[app].english || []).indexOf(rest) >= 0;
+    var prefix = APPS[app].locales && locale && !plain ? "/" + locale : "";
     return prefix + "/" + app + "/" + rest;
   }
 

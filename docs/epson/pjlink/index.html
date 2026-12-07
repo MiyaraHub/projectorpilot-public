@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#1B5E20" />
+<title>What Is PJLink? Projector Network Control Explained</title>
+<meta name="description" content="PJLink is an open network standard for controlling projectors on port 4352. See what it does, how its password works, and how Projector Pilot uses it." />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<link rel="canonical" href="https://projectorpilot.com/epson/pjlink/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/pjlink/" />
+<link rel="alternate" hreflang="x-default" href="https://projectorpilot.com/epson/pjlink/" />
+<!--/hreflang-->
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<meta property="og:site_name" content="Projector Pilot" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="What Is PJLink? Projector Network Control Explained" />
+<meta property="og:description" content="PJLink is an open network standard for controlling projectors on port 4352. See what it does, how its password works, and how Projector Pilot uses it." />
+<meta property="og:url" content="https://projectorpilot.com/epson/pjlink/" />
+<meta property="og:image" content="https://projectorpilot.com/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Projector Pilot, the control app for Epson and PJLink projectors, shown on a phone" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="What Is PJLink? Projector Network Control Explained" />
+<meta name="twitter:description" content="PJLink is an open network standard for controlling projectors on port 4352. See what it does, how its password works, and how Projector Pilot uses it." />
+<meta name="twitter:image" content="https://projectorpilot.com/assets/og-card.png" />
+<meta name="twitter:image:alt" content="Projector Pilot, the control app for Epson and PJLink projectors, shown on a phone" />
+<script type="application/ld+json" id="seo-graph">
+{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://projectorpilot.com/#organization", "name": "MiyaraHub Technologies LLC", "url": "https://miyarahub.com", "logo": {"@type": "ImageObject", "url": "https://projectorpilot.com/assets/icon-512.png", "width": 512, "height": 512}, "sameAs": ["https://github.com/MiyaraHub"]}, {"@type": "WebSite", "@id": "https://projectorpilot.com/#website", "url": "https://projectorpilot.com/", "name": "Projector Pilot", "inLanguage": "en", "publisher": {"@id": "https://projectorpilot.com/#organization"}}, {"@type": "WebPage", "@id": "https://projectorpilot.com/epson/pjlink/#webpage", "url": "https://projectorpilot.com/epson/pjlink/", "name": "What Is PJLink? Projector Network Control Explained", "description": "PJLink is an open network standard for controlling projectors on port 4352. See what it does, how its password works, and how Projector Pilot uses it.", "isPartOf": {"@id": "https://projectorpilot.com/#website"}, "inLanguage": "en", "dateModified": "2026-12-06", "primaryImageOfPage": {"@type": "ImageObject", "url": "https://projectorpilot.com/assets/og-card.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://projectorpilot.com/epson/pjlink/#breadcrumb"}, "about": {"@id": "https://projectorpilot.com/epson/#app"}}, {"@type": "TechArticle", "@id": "https://projectorpilot.com/epson/pjlink/#article", "headline": "What is PJLink?", "description": "PJLink is an open network standard for controlling projectors on port 4352. See what it does, how its password works, and how Projector Pilot uses it.", "image": "https://projectorpilot.com/assets/og-card.png", "datePublished": "2026-12-06", "dateModified": "2026-12-06", "inLanguage": "en", "mainEntityOfPage": {"@id": "https://projectorpilot.com/epson/pjlink/#webpage"}, "about": {"@id": "https://projectorpilot.com/epson/#app"}, "author": {"@id": "https://projectorpilot.com/#organization"}, "publisher": {"@id": "https://projectorpilot.com/#organization"}, "isPartOf": {"@id": "https://projectorpilot.com/#website"}}, {"@type": "BreadcrumbList", "@id": "https://projectorpilot.com/epson/pjlink/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://projectorpilot.com/epson/"}, {"@type": "ListItem", "position": 2, "name": "What is PJLink", "item": "https://projectorpilot.com/epson/pjlink/"}]}, {"@type": "FAQPage", "@id": "https://projectorpilot.com/epson/pjlink/#faq", "mainEntity": [{"@type": "Question", "name": "What is PJLink?", "acceptedAnswer": {"@type": "Answer", "text": "PJLink is an open network control standard that many projector brands support. It gives every compliant projector the same small command set, so one app can control projectors from different makers. The projector listens on TCP port 4352. Projector Pilot connects there, alongside Epson's own ESC/VP21 on port 3629 and Web Control on port 80, and uses whichever answers."}}, {"@type": "Question", "name": "What can PJLink do in Projector Pilot?", "acceptedAnswer": {"@type": "Answer", "text": "Class 1 commands cover power, input selection, A/V mute, lamp hours, error status, the projector name and manufacturer information. Class 2 projectors can also answer queries for class, serial number, software version, resolution and filter hours. The app asks, and shows only what the projector answers."}}, {"@type": "Question", "name": "Does PJLink need a password?", "acceptedAnswer": {"@type": "Answer", "text": "Only if the projector is set to require one. When it is, the projector sends a random number and the app answers with an MD5 digest of that number and the password, so the password never crosses the network in clear text. Enter it in the PJLink Password field of the projector's settings. If you leave it empty the app falls back to the Network Password field. A projector that wants a password and gets none answers with an authentication error."}}, {"@type": "Question", "name": "How do I turn PJLink on?", "acceptedAnswer": {"@type": "Answer", "text": "Open the projector's own network menu and enable PJLink, then add the projector in Projector Pilot by scanning or typing its IP address. With network control off, the projector does not answer. If the connection fails, Troubleshooting walks through each symptom, and the Web Control page covers the other password a projector can ask for."}}, {"@type": "Question", "name": "Is PJLink enough, or do I need Web Control?", "acceptedAnswer": {"@type": "Answer", "text": "PJLink covers the basics. Lens moves, per-edge blanking, memory-slot reports and the extra signal and network readouts come from Epson Web Control, so a PJLink-only projector shows fewer controls. That is the app being honest: a control the projector cannot answer is not shown, and a transport that does not answer is skipped, not treated as unsupported."}}]}]}
+</script>
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+</head>
+<body>
+
+<header class="nav"><div class="wrap">
+<a class="brand" href="/epson/"><img src="/assets/icon-192.png" alt="Projector Pilot" width="192" height="192" decoding="async" />Projector Pilot</a>
+<button class="nav-toggle" aria-label="Menu" onclick="document.getElementById('m').classList.toggle('open')">&#9776;</button>
+<nav id="m" data-i18n-search="Search the guide..." data-i18n-empty="No matches for" data-i18n-language="Language"><a href="/epson/#features">Features</a><a href="/epson/guide/">Guide</a><a href="/epson/pricing/">Pricing</a><a href="/epson/highlights/">Highlights</a><a href="/epson/guide/home-automation/">Home Assistant</a><a href="/epson/help/">Help</a><a class="cta" href="/epson/#download">GET THE APP</a></nav>
+</div></header>
+
+<section>
+  <div class="wrap">
+    <div class="crumb"><a href="/epson/">Home</a> &rsaquo; What is PJLink</div>
+    <div class="eyebrow">Network control</div>
+    <h1>What is PJLink?</h1>
+    <p class="lead">PJLink is an open standard for controlling a projector over the network on TCP port 4352. Projector Pilot speaks it to switch power and inputs and to read lamp hours and errors from many brands.</p>
+  </div>
+</section>
+
+<section id="what-is-pjlink">
+  <div class="wrap">
+    <h2>What is PJLink?</h2>
+    <p>PJLink is an open network control standard that many projector brands support. It gives every compliant projector the same small command set, so one app can control projectors from different makers.</p>
+    <p>The projector listens on TCP port 4352. Projector Pilot connects there, alongside Epson's own ESC/VP21 on port 3629 and Web Control on port 80, and uses whichever answers.</p>
+  </div>
+</section>
+
+<section id="what-can-pjlink-do-in-projector-pilot">
+  <div class="wrap">
+    <h2>What can PJLink do in Projector Pilot?</h2>
+    <p>Class 1 commands cover power, input selection, A/V mute, lamp hours, error status, the projector name and manufacturer information.</p>
+    <p>Class 2 projectors can also answer queries for class, serial number, software version, resolution and filter hours. The app asks, and shows only what the projector answers.</p>
+  </div>
+</section>
+
+<section id="does-pjlink-need-a-password">
+  <div class="wrap">
+    <h2>Does PJLink need a password?</h2>
+    <p>Only if the projector is set to require one. When it is, the projector sends a random number and the app answers with an MD5 digest of that number and the password, so the password never crosses the network in clear text.</p>
+    <p>Enter it in the PJLink Password field of the projector's settings. If you leave it empty the app falls back to the Network Password field. A projector that wants a password and gets none answers with an authentication error.</p>
+  </div>
+</section>
+
+<section id="how-do-i-turn-pjlink-on">
+  <div class="wrap">
+    <h2>How do I turn PJLink on?</h2>
+    <p>Open the projector's own network menu and enable PJLink, then add the projector in Projector Pilot by scanning or typing its IP address. With network control off, the projector does not answer.</p>
+    <p>If the connection fails, <a href="/epson/guide/troubleshooting/">Troubleshooting</a> walks through each symptom, and <a href="/epson/web-control-password/">the Web Control page</a> covers the other password a projector can ask for.</p>
+  </div>
+</section>
+
+<section id="is-pjlink-enough-or-do-i-need-web-control">
+  <div class="wrap">
+    <h2>Is PJLink enough, or do I need Web Control?</h2>
+    <p>PJLink covers the basics. Lens moves, per-edge blanking, memory-slot reports and the extra signal and network readouts come from Epson Web Control, so a PJLink-only projector shows fewer controls.</p>
+    <p>That is the app being honest: a control the projector cannot answer is not shown, and a transport that does not answer is skipped, not treated as unsupported.</p>
+  </div>
+</section>
+
+<div class="wrap"><p class="crumb updated">Last updated <time datetime="2026-12-06">December 6, 2026</time></p></div>
+<footer><div class="wrap">
+<div class="foot-brand"><img src="/assets/icon-192.png" alt="Projector Pilot" width="192" height="192" loading="lazy" decoding="async" /><div style="font-family:var(--disp);font-weight:700;font-size:1.05rem;color:var(--ink)">Projector Pilot</div></div>
+<div class="flinks"><a href="/epson/guide/">User Guide</a><a href="/epson/pricing/">Pricing</a><a href="/epson/highlights/">Highlights</a><a href="/epson/guide/home-automation/">Home Assistant</a><a href="/epson/help/">Help &amp; FAQ</a><a href="/epson/compatible-projectors/">Compatible projectors</a><a href="https://miyarahub.com">MiyaraHub</a><a href="/epson/help/#privacy">Privacy</a><a href="/epson/help/#terms">Terms</a></div>
+<div class="flinks"><a href="/epson/guide/getting-started/">Getting Started</a><a href="/epson/guide/dashboard/">Dashboard</a><a href="/epson/guide/remote/">Remote</a><a href="/epson/guide/picture/">Picture</a><a href="/epson/guide/lens/">Lens</a><a href="/epson/guide/scenes/">Scenes</a><a href="/epson/guide/home-assistant-dashboard/">HA Dashboard</a><a href="/epson/guide/maintenance/">Maintenance</a><a href="/epson/guide/settings/">Settings</a><a href="/epson/guide/languages/">Languages</a></div>
+<p class="crosslink">Using a JVC D-ILA projector? <a href="/jvc/" data-app-pick="jvc">See Projector Pilot D-ILA &rarr;</a></p>
+<p class="legal">&copy; 2026 MiyaraHub Technologies LLC. Projector Pilot is an independent app for Epson and PJLink projectors. It is not affiliated with, endorsed by, or sponsored by Epson, the PJLink standards body, Home Assistant, Hubitat, Apple, Google or Microsoft. Epson, PJLink, Home Assistant, Hubitat, App Store, Mac App Store, Google Play and Microsoft Store are trademarks of their respective owners, named only to describe what the app works with.</p>
+</div></footer>
+<script src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/apps.js"></script>
+</body>
+</html>

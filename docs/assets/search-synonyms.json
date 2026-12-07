@@ -1,0 +1,117 @@
+{
+ "automation": [
+  "home automation"
+ ],
+ "brightness": [
+  "picture"
+ ],
+ "buy": [
+  "pricing",
+  "pro"
+ ],
+ "colour": [
+  "color"
+ ],
+ "cost": [
+  "pricing",
+  "pro"
+ ],
+ "discover": [
+  "find"
+ ],
+ "focus": [
+  "lens"
+ ],
+ "free": [
+  "pricing"
+ ],
+ "gamma": [
+  "picture"
+ ],
+ "hass": [
+  "home assistant"
+ ],
+ "hdr": [
+  "picture"
+ ],
+ "homeassistant": [
+  "home assistant"
+ ],
+ "hours": [
+  "lamp",
+  "laser"
+ ],
+ "ios": [
+  "iphone",
+  "ipad"
+ ],
+ "ip": [
+  "address"
+ ],
+ "iphone": [
+  "ios"
+ ],
+ "lamp": [
+  "laser",
+  "hours"
+ ],
+ "lan": [
+  "network"
+ ],
+ "laptop": [
+  "windows",
+  "mac"
+ ],
+ "models": [
+  "compatible"
+ ],
+ "mqtt": [
+  "home assistant"
+ ],
+ "offline": [
+  "network"
+ ],
+ "password": [
+  "settings"
+ ],
+ "pc": [
+  "windows"
+ ],
+ "phone": [
+  "iphone",
+  "android",
+  "mobile"
+ ],
+ "preset": [
+  "scenes"
+ ],
+ "price": [
+  "pricing",
+  "pro"
+ ],
+ "remote": [
+  "control"
+ ],
+ "scan": [
+  "find"
+ ],
+ "scene": [
+  "scenes",
+  "preset"
+ ],
+ "shift": [
+  "lens"
+ ],
+ "supported": [
+  "compatible"
+ ],
+ "webhook": [
+  "home automation"
+ ],
+ "wifi": [
+  "network"
+ ],
+ "zoom": [
+  "lens"
+ ]
+}

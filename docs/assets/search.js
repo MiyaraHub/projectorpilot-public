@@ -1,4 +1,81 @@
 (function () {
+  var STOP = {it:1,much:1,are:1,be:1,there:1,when:1,where:1,why:1,you:1,your:1,a:1,an:1,and:1,app:1,apps:1,application:1,for:1,from:1,in:1,is:1,my:1,of:1,on:1,or:1,the:1,to:1,what:1,with:1,how:1,do:1,i:1,can:1,does:1};
+  var SYN = {};
+
+  function near(a, b) {
+    if (a === b) return true;
+    if (a.length < 5 || b.length < 5 || Math.abs(a.length - b.length) > 1) return false;
+    var i = 0, j = 0, miss = 0;
+    while (i < a.length && j < b.length) {
+      if (a[i] === b[j]) { i++; j++; continue; }
+      if (++miss > 1) return false;
+      if (a.length > b.length) i++; else if (b.length > a.length) j++; else { i++; j++; }
+    }
+    return miss + (a.length - i) + (b.length - j) <= 1;
+  }
+
+  function has(words, t) {
+    if (words.indexOf(t) >= 0) return true;
+    for (var i = 0; i < words.length; i++) {
+      if (words[i].indexOf(t) === 0 && t.length >= 3) return true;
+      if (near(words[i], t)) return true;
+    }
+    return false;
+  }
+
+  function words(text) { return (text || "").toLowerCase().split(/[^\p{L}\p{N}]+/u).filter(Boolean); }
+
+  function phrase(hay, needle) {
+    if (needle.length < 2) return false;
+    for (var i = 0; i + needle.length <= hay.length; i++) {
+      var j = 0;
+      while (j < needle.length && hay[i + j] === needle[j]) j++;
+      if (j === needle.length) return true;
+    }
+    return false;
+  }
+
+  function rank(index, q, syn) {
+    var asked = words(q);
+    var terms = words(q).filter(function (t) { return !STOP[t]; });
+    if (!terms.length) return [];
+    var need = terms.length === 1 ? 1 : Math.ceil(terms.length * 0.5);
+    var docs = index.map(function (p) {
+      return { p: p, title: words(p.t), head: words(p.h), body: words(p.k + " " + p.u + " " + (p.x || "")), vocab: words(p.v) };
+    });
+    function weight(alt) {
+      var parts = words(alt), df = 0;
+      docs.forEach(function (d) {
+        if (parts.every(function (x) { return has(d.title, x) || has(d.head, x) || has(d.body, x) || has(d.vocab, x); })) df++;
+      });
+      var idf = Math.log(1 + docs.length / Math.max(df, 1));
+      return idf * idf;
+    }
+    return docs.map(function (d) {
+      var p = d.p, title = d.title, head = d.head, body = d.body, vocab = d.vocab;
+      var score = 0, hit = 0;
+      terms.forEach(function (t) {
+        var alts = [t].concat((syn && syn[t]) || []);
+        var best = 0;
+        alts.forEach(function (alt) {
+          var parts = words(alt), w = 0;
+          if (parts.every(function (x) { return has(title, x); })) w = 6;
+          else if (parts.every(function (x) { return has(head, x); })) w = 3;
+          else if (parts.every(function (x) { return has(body, x); })) w = 1;
+          else if (parts.every(function (x) { return has(vocab, x); })) w = 0.5;
+          if (alt !== t && w) w = w * 0.9;
+          if (w) w = w * weight(alt);
+          if (w > best) best = w;
+        });
+        if (best) { hit++; score += best; }
+      });
+      if (hit >= need) score += phrase(title, asked) ? 4 : phrase(head, asked) ? 2 : 0;
+      return hit >= need ? { p: p, s: score + hit * 2 } : null;
+    }).filter(Boolean).sort(function (a, b) { return b.s - a.s || (a.p.u < b.p.u ? -1 : 1); }).slice(0, 8).map(function (x) { return x.p; });
+  }
+
+  if (typeof module !== "undefined" && module.exports) { module.exports = { rank: rank }; return; }
+
   var LANG = (document.documentElement.getAttribute("lang") || "en").toLowerCase();
   var UI = (document.getElementById("m") || { dataset: {} }).dataset;
   var SECTION = /^\/(?:[a-z]{2}(?:-[a-z]+)?\/)?jvc\//.test(location.pathname) ? "jvc" : null;
@@ -30,25 +107,13 @@
     if (idx) return cb(idx);
     if (loading) return;
     loading = true;
-    fetch(INDEX_URL).then(function (r) { return r.json(); }).then(function (d) {
-      idx = d; loading = false; cb(idx);
+    var syn = LANG === "en" ? fetch("/assets/search-synonyms.json").then(function (r) { return r.json(); }).catch(function () { return {}; }) : Promise.resolve({});
+    Promise.all([fetch(INDEX_URL).then(function (r) { return r.json(); }), syn]).then(function (v) {
+      idx = v[0]; SYN = v[1]; loading = false; cb(idx);
     }).catch(function () { loading = false; });
   }
 
-  function search(q) {
-    var terms = q.toLowerCase().split(/\s+/).filter(Boolean);
-    if (!terms.length) return [];
-    return idx.map(function (p) {
-      var hay = (p.t + " " + p.k + " " + p.u).toLowerCase();
-      var score = 0, ok = true;
-      terms.forEach(function (t) {
-        var i = hay.indexOf(t);
-        if (i < 0) { ok = false; return; }
-        score += (p.t.toLowerCase().indexOf(t) >= 0 ? 5 : 1);
-      });
-      return ok ? { p: p, s: score } : null;
-    }).filter(Boolean).sort(function (a, b) { return b.s - a.s; }).slice(0, 8).map(function (x) { return x.p; });
-  }
+  function search(q) { return rank(idx, q, SYN); }
 
   function build() {
     var nav = document.querySelector("header.nav .wrap") || document.querySelector("header .wrap");

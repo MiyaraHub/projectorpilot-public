@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <meta name="theme-color" content="#1B5E20" />
 <title>Prosjektorscener med ett trykk - Projector Pilot</title>
-<meta name="description" content="Lagre prosjektorens strøm, inngang, bilde, objektivminne og mer som en scene og kall den opp med ett trykk. Hver scene kan bli et Home Assistant-skript. Pro." />
+<meta name="description" content="Lagre prosjektorens strøm, inngang, bilde, lys og mer som en Scene og hent den fram med ett trykk. Hver Scene kan bli et Home Assistant-skript. Pro." />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <link rel="canonical" href="https://projectorpilot.com/nb/epson/guide/scenes/" />
 <!--hreflang-->
@@ -78,7 +78,7 @@
 <meta property="og:locale:alternate" content="zh_TW" />
 <meta property="og:type" content="article" />
 <meta property="og:title" content="Prosjektorscener med ett trykk - Projector Pilot" />
-<meta property="og:description" content="Lagre prosjektorens strøm, inngang, bilde, objektivminne og mer som en scene og kall den opp med ett trykk. Hver scene kan bli et Home Assistant-skript. Pro." />
+<meta property="og:description" content="Lagre prosjektorens strøm, inngang, bilde, lys og mer som en Scene og hent den fram med ett trykk. Hver Scene kan bli et Home Assistant-skript. Pro." />
 <meta property="og:url" content="https://projectorpilot.com/nb/epson/guide/scenes/" />
 <meta property="og:image" content="https://projectorpilot.com/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -87,11 +87,11 @@
 <meta property="og:image:alt" content="Projector Pilot, the control app for Epson and PJLink projectors, shown on a phone" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Prosjektorscener med ett trykk - Projector Pilot" />
-<meta name="twitter:description" content="Lagre prosjektorens strøm, inngang, bilde, objektivminne og mer som en scene og kall den opp med ett trykk. Hver scene kan bli et Home Assistant-skript. Pro." />
+<meta name="twitter:description" content="Lagre prosjektorens strøm, inngang, bilde, lys og mer som en Scene og hent den fram med ett trykk. Hver Scene kan bli et Home Assistant-skript. Pro." />
 <meta name="twitter:image" content="https://projectorpilot.com/assets/og-card.png" />
 <meta name="twitter:image:alt" content="Projector Pilot, the control app for Epson and PJLink projectors, shown on a phone" />
 <script type="application/ld+json" id="seo-graph">
-{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://projectorpilot.com/#organization", "name": "MiyaraHub Technologies LLC", "url": "https://miyarahub.com", "logo": {"@type": "ImageObject", "url": "https://projectorpilot.com/assets/icon-512.png", "width": 512, "height": 512}, "sameAs": ["https://github.com/MiyaraHub"]}, {"@type": "WebSite", "@id": "https://projectorpilot.com/#website", "url": "https://projectorpilot.com/", "name": "Projector Pilot", "inLanguage": "nb", "publisher": {"@id": "https://projectorpilot.com/#organization"}}, {"@type": "WebPage", "@id": "https://projectorpilot.com/epson/guide/scenes/#webpage", "url": "https://projectorpilot.com/epson/guide/scenes/", "name": "Prosjektorscener med ett trykk - Projector Pilot", "description": "Lagre prosjektorens strøm, inngang, bilde, objektivminne og mer som en scene og kall den opp med ett trykk. Hver scene kan bli et Home Assistant-skript. Pro.", "isPartOf": {"@id": "https://projectorpilot.com/#website"}, "inLanguage": "nb", "dateModified": "2026-10-01", "primaryImageOfPage": {"@type": "ImageObject", "url": "https://projectorpilot.com/assets/og-card.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://projectorpilot.com/epson/guide/scenes/#breadcrumb"}, "about": {"@id": "https://projectorpilot.com/epson/#app"}}, {"@type": "TechArticle", "@id": "https://projectorpilot.com/epson/guide/scenes/#article", "headline": "Prosjektorscener: hele rommet ditt, med ett trykk", "description": "Lagre prosjektorens strøm, inngang, bilde, objektivminne og mer som en scene og kall den opp med ett trykk. Hver scene kan bli et Home Assistant-skript. Pro.", "image": "https://projectorpilot.com/screenshots/05-scenes.png", "datePublished": "2026-09-23", "dateModified": "2026-10-01", "inLanguage": "nb", "mainEntityOfPage": {"@id": "https://projectorpilot.com/epson/guide/scenes/#webpage"}, "about": {"@id": "https://projectorpilot.com/epson/#app"}, "author": {"@id": "https://projectorpilot.com/#organization"}, "publisher": {"@id": "https://projectorpilot.com/#organization"}, "isPartOf": {"@id": "https://projectorpilot.com/#website"}}, {"@type": "BreadcrumbList", "@id": "https://projectorpilot.com/epson/guide/scenes/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Hjem", "item": "https://projectorpilot.com/epson/"}, {"@type": "ListItem", "position": 2, "name": "Brukerguide", "item": "https://projectorpilot.com/epson/guide/"}, {"@type": "ListItem", "position": 3, "name": "Scener", "item": "https://projectorpilot.com/epson/guide/scenes/"}]}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://projectorpilot.com/#organization", "name": "MiyaraHub Technologies LLC", "url": "https://miyarahub.com", "logo": {"@type": "ImageObject", "url": "https://projectorpilot.com/assets/icon-512.png", "width": 512, "height": 512}, "sameAs": ["https://github.com/MiyaraHub"]}, {"@type": "WebSite", "@id": "https://projectorpilot.com/#website", "url": "https://projectorpilot.com/", "name": "Projector Pilot", "inLanguage": "nb", "publisher": {"@id": "https://projectorpilot.com/#organization"}}, {"@type": "WebPage", "@id": "https://projectorpilot.com/epson/guide/scenes/#webpage", "url": "https://projectorpilot.com/epson/guide/scenes/", "name": "Prosjektorscener med ett trykk - Projector Pilot", "description": "Lagre prosjektorens strøm, inngang, bilde, lys og mer som en Scene og hent den fram med ett trykk. Hver Scene kan bli et Home Assistant-skript. Pro.", "isPartOf": {"@id": "https://projectorpilot.com/#website"}, "inLanguage": "nb", "dateModified": "2026-12-06", "primaryImageOfPage": {"@type": "ImageObject", "url": "https://projectorpilot.com/assets/og-card.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://projectorpilot.com/epson/guide/scenes/#breadcrumb"}, "about": {"@id": "https://projectorpilot.com/epson/#app"}}, {"@type": "TechArticle", "@id": "https://projectorpilot.com/epson/guide/scenes/#article", "headline": "Prosjektorscener: hele rommet ditt, med ett trykk", "description": "Lagre prosjektorens strøm, inngang, bilde, lys og mer som en Scene og hent den fram med ett trykk. Hver Scene kan bli et Home Assistant-skript. Pro.", "image": "https://projectorpilot.com/screenshots/05-scenes.png", "datePublished": "2026-09-23", "dateModified": "2026-12-06", "inLanguage": "nb", "mainEntityOfPage": {"@id": "https://projectorpilot.com/epson/guide/scenes/#webpage"}, "about": {"@id": "https://projectorpilot.com/epson/#app"}, "author": {"@id": "https://projectorpilot.com/#organization"}, "publisher": {"@id": "https://projectorpilot.com/#organization"}, "isPartOf": {"@id": "https://projectorpilot.com/#website"}}, {"@type": "BreadcrumbList", "@id": "https://projectorpilot.com/epson/guide/scenes/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Hjem", "item": "https://projectorpilot.com/epson/"}, {"@type": "ListItem", "position": 2, "name": "Brukerguide", "item": "https://projectorpilot.com/epson/guide/"}, {"@type": "ListItem", "position": 3, "name": "Scener", "item": "https://projectorpilot.com/epson/guide/scenes/"}]}]}
 </script>
 <link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
@@ -112,29 +112,31 @@
       <div>
         <div class="eyebrow">Scener-fanen &middot; Pro</div>
         <h1>Prosjektorscener: hele rommet ditt, med ett trykk</h1>
-        <p class="lead">En scene fanger opp prosjektoren akkurat slik den er nå og henter alt tilbake senere med ett enkelt trykk. Filmkveld, den store kampen, en lys søndagsmatiné - hver sin scene, hver bare ett trykk unna. Du velger nøyaktig hvilke deler en scene beholder, og bare delene prosjektoren din faktisk oppgir tilbys.</p>
-        <p class="lead">Scener er en del av <a href="/nb/epson/pricing/">Projector Pilot Pro</a>.</p>
+        <p class="lead">En Scene lagrer prosjektorens gjeldende tilstand og gjenoppretter den med ett trykk, for filmkvelden eller den store kampen. Du velger hvilke deler en Scene beholder, og bare delene prosjektoren din rapporterer tilbys.</p>
+        <p class="lead"><b>Scener</b> er en del av <a href="/nb/epson/pricing/">Projector Pilot Pro</a>.</p>
       </div>
       <img src="/screenshots/05-scenes.png" alt="Scener-fanen i Projector Pilot med Lagre gjeldende-knappen" width="1600" height="2384" decoding="async" />
     </div>
   </div>
 </section>
+<nav class="onpage" aria-label="På denne siden"><div class="wrap"><p class="where"><b>Hvor i appen:</b> <b>Scener</b></p><p><b>På denne siden:</b> <a href="#set-the-room-then-capture-it">Sett opp rommet, og fang det opp</a> <a href="#as-much-or-as-little-as-you-tick">Så mye eller så lite du haker av</a> <a href="#every-scene-becomes-a-home-assistant-script">Hver scene blir et Home Assistant-skript</a> <a href="#shareable-scene-profiles">Delbare sceneprofiler</a> <a href="#save-share">Lagre, importer og eksporter</a> <a href="#scene-groups">Inngangskilde og de andre gruppene</a> <a href="#related-guides">Relaterte guider</a></p></div></nav>
 
-<section>
+
+<section id="set-the-room-then-capture-it">
   <div class="wrap">
     <div class="section-head">
       <div class="eyebrow">Slik lagrer du en</div>
       <h2>Sett opp rommet, og fang det opp</h2>
     </div>
     <ol class="steps">
-      <li><b>Sett det opp.</b> Få prosjektoren akkurat slik du vil ha den - inngangen, fargemodusen, bildet, objektivminnet, hele pakken.</li>
+      <li><b>Sett det opp.</b> Få prosjektoren akkurat slik du vil ha den - inngangen, fargemodusen, bildet, lysutgangen, hele pakka.</li>
       <li><b>Lagre gjeldende.</b> På Scener-fanen trykker du på <b>Lagre gjeldende</b>, gir scenen et navn og haker av hvilke deler som skal beholdes. Velgeren tilbyr bare det prosjektoren din oppgir, så du lagrer aldri en innstilling modellen din ikke har.</li>
       <li><b>Kall opp.</b> Trykk på scenen for å bruke den. Projector Pilot bekrefter hver innstilling mot prosjektoren underveis og hevder aldri en endring som ikke slo gjennom.</li>
     </ol>
   </div>
 </section>
 
-<section>
+<section id="as-much-or-as-little-as-you-tick">
   <div class="wrap">
     <div class="section-head">
       <div class="eyebrow">Hva en scene fanger opp</div>
@@ -154,18 +156,18 @@
   </div>
 </section>
 
-<section>
+<section id="every-scene-becomes-a-home-assistant-script">
   <div class="wrap">
     <div class="section-head">
       <div class="eyebrow">Automatisering</div>
       <h2>Hver scene blir et Home Assistant-skript</h2>
       <p class="lead">Lim inn én blokk i Home Assistant-konfigurasjonen én gang, så skriver Projector Pilot et skript for hver scene du har, pluss strøm, hver inngang, hver fargemodus og hvert objektivminne prosjektoren din faktisk har. En automatisering eller en stemmeassistent kan da kjøre hvilken som helst scene, og appen fjerner skriptene den skrev når du slår av synk, uten å røre noe annet.</p>
     </div>
-    <div class="note">Scener fungerer også via <b>webhooks</b> - å kalle opp en scene kan poste til en URL du eier - og speiles over på <b>Hubitat</b> gjennom Maker API. Alt står i <a href="/nb/epson/guide/home-automation/">Home Assistant-guiden</a>.</div>
+    <div class="note">Scener fungerer også gjennom <b>webhooks</b> - å hente fram en Scene kan poste til en URL du eier - og å hente fram en Scene bytter tilsvarende inngang på en <b>Hubitat</b>-hub via Maker API. Alt står i <a href="/nb/epson/guide/home-automation/">Home Assistant-guiden</a>.</div>
   </div>
 </section>
 
-<section>
+<section id="shareable-scene-profiles">
   <div class="wrap">
     <div class="section-head">
       <div class="eyebrow">Del det du har laget</div>
@@ -175,7 +177,36 @@
   </div>
 </section>
 
-<section>
+<section id="save-share">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Scener</div>
+      <h2>Lagre, importer og eksporter</h2>
+      <p class="lead">Trykk på <b>Lagre scene</b>, gi den et navn og huk av for hva som skal fanges opp.</p>
+    </div>
+    <ul class="plain">
+      <li><b>Lagre scene</b> - Et ark med scenenavnet og én avkrysningsboks per gruppe. Bare grupper med en støttet kommando og en lest verdi tilbys.</li>
+      <li><b>Fargemodus og bilde og Signal og HDR</b> - To av disse gruppene.</li>
+      <li><b>Importer en delt scene</b> - Tilbyr <b>Åpne en scenefil</b> (en .ppscene- eller .json-fil) eller <b>Lim inn scenetekst</b>, deretter et sammendrag av hvor mange innstillinger som sendes.</li>
+      <li><b>Eksporter og del</b> - Skriver en .ppscene-fil og åpner delingsarket.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="scene-groups">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Scener</div>
+      <h2>Inngangskilde og de andre gruppene</h2>
+      <p class="lead">Arket Lagre scene tilbyr en avkrysningsboks per gruppe.</p>
+    </div>
+    <ul class="plain">
+      <li><b>Inngangskilde</b> - Tilbys når prosjektoren støtter inngangskommandoen og gjeldende inngang kan leses.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="related-guides">
   <div class="wrap">
     <div class="section-head">
       <div class="eyebrow">Les videre</div>
@@ -190,6 +221,8 @@
   </div>
 </section>
 
+<div class="wrap"><p class="crumb updated">Sist oppdatert <time datetime="2026-12-06">6. desember 2026</time></p></div>
+<section class="manual-foot"><div class="wrap"><p class="iffails"><b>Hvis det ikke fungerer:</b> <a href="/epson/guide/troubleshooting/#scene-partial">En scene kjørte, men sa avvist, ubekreftet eller ikke støttet, eller kjørte ikke.</a>, eller den <a href="/epson/guide/troubleshooting/">fullstendige feilsøkingssiden</a>.</p><nav class="pathnav" aria-label="Sett opp i rekkefølge"><a rel="prev" href="/nb/epson/guide/lens/">&larr; Objektiv</a><a rel="next" href="/nb/epson/guide/home-automation/">Home Assistant &rarr;</a></nav></div></section>
 <footer><div class="wrap">
 <div class="foot-brand"><img src="/assets/icon-192.png" alt="Projector Pilot" width="192" height="192" loading="lazy" decoding="async" /><div style="font-family:var(--disp);font-weight:700;font-size:1.05rem;color:var(--ink)">Projector Pilot</div></div>
 <div class="flinks"><a href="/nb/epson/guide/">Brukerveiledning</a><a href="/nb/epson/pricing/">Priser</a><a href="/nb/epson/highlights/">Høydepunkter</a><a href="/nb/epson/guide/home-automation/">Home Assistant</a><a href="/nb/epson/help/">Hjelp &amp; FAQ</a><a href="/nb/epson/compatible-projectors/">Kompatible prosjektorer</a><a href="https://miyarahub.com">MiyaraHub</a><a href="/nb/epson/help/#privacy">Personvern</a><a href="/nb/epson/help/#terms">Vilkår</a></div>
