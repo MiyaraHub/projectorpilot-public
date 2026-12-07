@@ -4,7 +4,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://projectorpilot.com/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/"/>
@@ -38,8 +38,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://projectorpilot.com/"/>
   </url>
   <url>
+    <loc>https://projectorpilot.com/apps/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/apps/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://projectorpilot.com/apps/"/>
+  </url>
+  <url>
     <loc>https://projectorpilot.com/ar/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/"/>
@@ -74,7 +80,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/cs/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/"/>
@@ -109,7 +115,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/da/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/"/>
@@ -144,7 +150,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/de/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/"/>
@@ -179,7 +185,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/el/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/"/>
@@ -256,7 +262,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/es/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/"/>
@@ -291,7 +297,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/fi/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/"/>
@@ -326,7 +332,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/fr/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/"/>
@@ -361,7 +367,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/he/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/"/>
@@ -396,7 +402,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/hi/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/"/>
@@ -431,7 +437,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/hu/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/"/>
@@ -466,7 +472,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/id/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/"/>
@@ -501,7 +507,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/it/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/"/>
@@ -536,7 +542,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/ja/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/"/>
@@ -608,7 +614,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/ko/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/"/>
@@ -643,7 +649,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/nb/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/"/>
@@ -678,7 +684,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/nl/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/"/>
@@ -713,7 +719,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/pl/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/"/>
@@ -748,7 +754,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/pt-br/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/"/>
@@ -783,7 +789,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/pt/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/"/>
@@ -818,7 +824,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/ro/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/"/>
@@ -853,7 +859,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/ru/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/"/>
@@ -888,7 +894,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/sv/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/"/>
@@ -923,7 +929,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/th/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/"/>
@@ -958,7 +964,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/tr/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/"/>
@@ -993,7 +999,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/uk/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/"/>
@@ -1028,7 +1034,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/vi/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/"/>
@@ -1063,7 +1069,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/zh-hans/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/"/>
@@ -1098,7 +1104,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/zh-hant/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/"/>

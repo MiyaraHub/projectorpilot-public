@@ -20,6 +20,7 @@ Motorized lens shift, focus, zoom and lens memories
 Scenes, maintenance insights and widgets
 Home Assistant, Hubitat and webhooks
 Projector Pilot for Epson →
+More apps from MiyaraHub: UC Remote, Syno Manager, AVR Maestro, UPSight and Fury Path →
 JVC D-ILA
 Projector Pilot D-ILA
 For JVC D-ILA projectors over the network, from DLA-X to the 2025 NZ series. Android, iOS, macOS and Windows.
@@ -37,7 +38,35 @@ Questions, answered
 Which app do I need? Projector Pilot is for Epson projectors over ESC/VP21 and Web Control, and for any PJLink projector. Projector Pilot D-ILA is for JVC D-ILA projectors.
 Do the apps need an account or a cloud service? No. Both apps talk to the projector on your own local network.
 Are they subscriptions? No. Each app has a free tier, and its Pro, Home Automation and bundle purchases are one-time.
-Last updated December 6, 2026
+Last updated December 7, 2026
+
+## UC Remote, Syno Manager, AVR Maestro, UPSight, Fury Path
+https://projectorpilot.com/apps/
+
+UC Remote, Syno Manager, AVR Maestro, UPSight, Fury Path
+Home › More apps
+MiyaraHub apps
+More MiyaraHub apps
+MiyaraHub Technologies also makes UC Remote, Syno Manager, AVR Maestro for Denon Marantz, UPSight and Fury Path. Each is a local-network control app with its own store page.
+What is UC Remote?
+UC Remote pairs over your local network, runs activities, drives the button grid and controls media players, lights, climate and covers. It has no account, no cloud and no telemetry.
+Listed on the stores as UC Remote. Get it on Google Play.
+What is Syno Manager?
+Syno Manager shows NAS health, storage, Docker, backups and cameras at a glance, with a demo NAS to explore and one-tap connection fixes.
+Listed on the stores as Syno Manager for Synology NAS. Get it on Google Play, App Store and Syno Manager website.
+What is AVR Maestro?
+AVR Maestro controls Denon and Marantz receivers over your local network, including multi-room for HEOS-enabled receivers, Audyssey, Dirac Live, zones, scenes and Home Assistant.
+Listed on the stores as AVR Maestro For Denon Marantz. Get it on Google Play, App Store and AVR Maestro website.
+What is UPSight?
+UPSight shows every UPS on your network in one app: battery, runtime, load and voltage live, with an alert when the power fails. It reads SNMP v1, v2c and v3 and NUT, and needs no account.
+Listed on the stores as UPSight for CyberPower Eaton. Get it on Google Play and App Store.
+What is Fury Path?
+Fury Path talks to your HDFury device over your own local network and puts every setting in one app, with a live signal readout for every input and output.
+Listed on the stores as FuryPath for HDFury Devices. Get it on Google Play and App Store.
+Are these apps affiliated with the brands they control?
+No. Each app is an independent product of MiyaraHub Technologies LLC. Unfolded Circle, Synology, Denon, Marantz, CyberPower, APC, Eaton, Tripp Lite and HDFury are trademarks of their owners, named here only to say which devices an app works with.
+All MiyaraHub apps and their store pages are also listed at miyarahub.com, on the Google Play developer page and on the App Store developer page.
+Last updated December 7, 2026
 
 ## App to Control Epson & PJLink Projectors - Projector Pilot
 https://projectorpilot.com/epson/

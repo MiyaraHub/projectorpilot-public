@@ -86,6 +86,10 @@ An independent network remote for JVC D-ILA projectors: power, inputs, picture s
 - [Home Assistant Dashboard](https://projectorpilot.com/jvc/guide/home-assistant-dashboard/): Build a Home Assistant dashboard for your JVC D-ILA projector in one tap: power, picture, scenes, inputs, lens memories and signal.
 - [Languages](https://projectorpilot.com/jvc/guide/languages/): Projector Pilot D-ILA speaks 29 languages, including right-to-left Arabic and Hebrew. Change the app language in Settings.
 
+## More from the same maker
+
+- [UC Remote, Syno Manager, AVR Maestro, UPSight, Fury Path](https://projectorpilot.com/apps/): The other MiyaraHub apps beside Projector Pilot: UC Remote, Syno Manager, AVR Maestro for Denon Marantz, UPSight and Fury Path, each with store links.
+
 ## Optional
 
 - [Projector Pilot: Remote Apps for Epson and JVC Projectors](https://projectorpilot.com/): Projector Pilot apps control projectors over your own network: Epson and PJLink projectors, and JVC D-ILA projectors. No account, no subscription.
