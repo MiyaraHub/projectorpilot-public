@@ -8,7 +8,7 @@ Key facts:
 - Projector Pilot (https://projectorpilot.com/epson/): on the stores: Google Play (https://play.google.com/store/apps/details?id=com.miyarahub.projectorpilot); App Store - iPhone, iPad and Mac (https://apps.apple.com/us/app/projector-pilot-pjlink-vp21/id6805125447); Microsoft Store (https://apps.microsoft.com/detail/9NG7C8T3SB93)
   - Works with: An Epson projector with ESC/VP21 or Web Control, or any PJLink projector, on the same local network as the device running the app.
   - Platforms: Android, iOS, Windows, macOS.
-  - Latest version: 1.7.0 (android, ios, macos, windows).
+  - Latest version: 1.13.0 (android, ios).
   - Pricing, from https://projectorpilot.com/epson/:
     - Free: $0 USD. Add a projector, power, input switching, live status and on-screen remote basics.
     - Projector Pilot Pro: $9.99 USD. One-time in-app purchase. Reference price; the store shows the price for your region.
