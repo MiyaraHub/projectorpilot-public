@@ -315,6 +315,7 @@ Tap Test Connection. The app confirms it can reach the projector and reads back 
 Tap Save Projector. The projector is added.
 Let the capability scan run. On a first add, the app probes the projector and shows a progress bar so you can see how far along it is. It is asking the projector what it actually supports - which protocols answer, which controls exist, the lens and picture ranges - so the app only ever shows you real controls. The result is remembered, so opening the app again does not re-scan. You land on the dashboard, reading live.
 A projector is scanned once and the result is cached. That is why the second launch is instant - the app already knows what your hardware can do.
+The Add Projector form: scan your Wi-Fi, or type the IP address and tap Test Connection.
 Finding the address
 Where your projector's IP lives
 If you add by IP, you need the projector's address on your network. Every Epson exposes it in the same place.
@@ -651,6 +652,7 @@ Pick the device that stands for the projector. The app suggests the likely one; 
 The app mirrors power, mute and input onto that device, sending only the commands the device accepts.
 Build Rule Machine rules against that device the way you would any other - the projector's state drives them.
 Only what the device accepts. The app sends a projector value to Hubitat only when the chosen device supports that command, so it never pushes something the device would reject.
+The Hubitat screen: hub address, Maker API app id and access token, then Find device (shown on the demo projector).
 Webhooks
 Set up Webhooks
 Webhooks are the catch-all. The app posts to a URL of yours when the projector powers on, powers off, changes input or recalls a Scene - a Home Assistant webhook, Node-RED, IFTTT, or anything that takes JSON.
@@ -669,6 +671,7 @@ The default payload is plain JSON - an event, the projector, and the value that 
 }
 Example payload. An input change carries input and input_code instead of the scene fields, and a power event carries only event, projector and timestamp. The event value is one of power_on, power_off, input_changed or scene_recalled.
 Re-linking fixes them all. If you re-link Home Assistant at a new address, the app updates every webhook that points at it at once, so a moved instance does not mean editing each one by hand.
+Adding a webhook trigger: pick the event, Home Assistant or Any URL, then the webhook ID and an optional payload.
 Troubleshooting
 Sign-in bounces back to the login page
 Make sure the address you entered is the one you actually reach Home Assistant on, including the port (usually :8123 ). The sign-in is a real browser login against your instance, so your username, password and two-factor code all apply. On a phone the sign-in completes whether the in-app browser hands the result back or the local callback returns first; if it still stalls, close the sheet and tap Sign in again.
@@ -718,6 +721,7 @@ Automatic. Match the phone or tablet with nothing to set.
 Your pick. Override the device and the choice applies at once and survives a restart.
 Right to left. Arabic and Hebrew turn the whole layout around - navigation, cards and lists mirror - while the values read off the projector still read the way the projector writes them.
 The projector's own words stay the projector's. Input names, color modes and every value the projector reports are shown exactly as it says them, in any language. Only Projector Pilot's own copy is translated.
+Settings, Language: System default first, then every language under its own name.
 The full list
 29 languages, each under its own name
 Language In the app
@@ -864,6 +868,7 @@ The hour report
 A verifiable report of the projector's hours - the record you want when a lamp is under warranty or a unit changes hands.
 Read, not assumed
 Everything here is what the projector reports. A figure it does not expose is said to be unknown, never filled in with a plausible-looking number.
+Maintenance shows the hours the projector reports, the insights you can set and the opt-in reminders (shown here on the built-in demo projector).
 Lamp or laser
 The label adapts to your projector
 A lamp projector and a laser projector do not age the same way, so the app does not pretend they do. It looks up which light source your model has, from a table of rated figures built into the app, and labels the hours accordingly - lamp on a lamp unit, laser on a laser unit - rather than showing one word for both.
@@ -1160,6 +1165,7 @@ Open Settings, then tap your projector in the Projectors list. Management appear
 Management - Child Lock, Control Panel Lock, Lens Lock, Log Save Destination and Batch Setup Range, each shown when a read confirms it.
 Color Uniformity - A card with an Adjust switch, Show the pattern while adjusting, an Adjustment level picker, point chips, red, green and blue sliders and Reset all points.
 Device Information - A screen with Refresh all settings. Cards cover Device, Current Signal, Capabilities, Lamp, Projection, Picture Status, Keystone, Lens, Available Inputs, Connection, Error Status and Status. A value the projector did not report shows a dash.
+Backup and Restore exports your settings to a file; projectors and passwords are never written to it.
 Settings
 Themes, backup, help, privacy and feedback
 Each of these is free.
@@ -1170,6 +1176,7 @@ Show explanation cards - Turns the explanation cards on or off across the app.
 Welcome & Setup Guide - Replays the welcome pages.
 Share usage analytics and Share crash reports - Two separate opt-in switches under About. Turning crash reports off deletes unsent reports.
 Feedback - Your message plus Attached diagnostics, a read-only list of what is sent: app version, device, projector and log entries.
+The Help section of Settings: feedback with the diagnostic log, the welcome guide, Guided Setup and the explanation cards.
 Settings
 Supported Devices and diagnostics in feedback
 Both are free.

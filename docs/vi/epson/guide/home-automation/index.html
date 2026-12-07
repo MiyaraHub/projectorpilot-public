@@ -330,6 +330,7 @@
       <li>Xây dựng các quy tắc <b>Rule Machine</b> dựa trên thiết bị đó như với bất kỳ thiết bị nào khác - trạng thái của máy chiếu điều khiển chúng.</li>
     </ol>
     <div class="note"><b>Chỉ những gì thiết bị chấp nhận.</b> Ứng dụng chỉ gửi giá trị máy chiếu tới Hubitat khi thiết bị đã chọn hỗ trợ lệnh đó, nên nó không bao giờ đẩy thứ mà thiết bị sẽ từ chối.</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/12-hubitat.png" alt="Màn hình Hubitat trong Projector Pilot với các trường Địa chỉ hub, ID ứng dụng Maker API và Mã truy cập cùng nút Tìm thiết bị" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>Màn hình Hubitat: địa chỉ hub, ID ứng dụng Maker API và mã truy cập, rồi Tìm thiết bị (hiển thị trên máy chiếu demo).</figcaption></figure>
   </div>
 </section>
 
@@ -357,6 +358,7 @@
 }</pre>
     <p class="capt">Ví dụ về payload. Thay đổi nguồn vào mang theo <code>input</code> và <code>input_code</code> thay cho các trường cảnh, còn sự kiện nguồn chỉ mang theo <code>event</code>, <code>projector</code> và <code>timestamp</code>. Giá trị <code>event</code> là một trong <code>power_on</code>, <code>power_off</code>, <code>input_changed</code> hoặc <code>scene_recalled</code>.</p>
     <div class="note"><b>Liên kết lại sẽ sửa tất cả.</b> Nếu bạn liên kết lại Home Assistant ở một địa chỉ mới, ứng dụng cập nhật mọi webhook trỏ tới nó cùng lúc, nên việc chuyển hệ thống sang nơi khác không có nghĩa là phải sửa từng cái thủ công.</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/13-webhooks.png" alt="Bảng Trình kích hoạt mới trong màn hình Webhooks của Projector Pilot: sự kiện, Home Assistant hoặc Bất kỳ URL nào, ID webhook và dữ liệu tải tùy chọn" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>Thêm trình kích hoạt webhook: chọn sự kiện, Home Assistant hoặc Bất kỳ URL nào, rồi nhập ID webhook và dữ liệu tải tùy chọn.</figcaption></figure>
   </div>
 </section>
 

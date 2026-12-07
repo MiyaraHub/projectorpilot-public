@@ -330,6 +330,7 @@
       <li>उस डिवाइस के खिलाफ़ <b>Rule Machine</b> नियम वैसे ही बनाएं जैसे किसी और के लिए बनाते - प्रोजेक्टर की स्थिति उन्हें चलाती है।</li>
     </ol>
     <div class="note"><b>सिर्फ़ वही जो डिवाइस स्वीकार करता है।</b> ऐप प्रोजेक्टर की वैल्यू Hubitat को तभी भेजता है जब चुना हुआ डिवाइस वह कमांड सपोर्ट करता हो, इसलिए वह कभी ऐसी चीज़ नहीं भेजता जिसे डिवाइस ठुकरा दे।</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/12-hubitat.png" alt="Projector Pilot में Hubitat स्क्रीन, जिसमें हब पता, Maker API ऐप आईडी और एक्सेस टोकन फ़ील्ड और डिवाइस खोजें बटन है" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>Hubitat स्क्रीन: हब पता, Maker API ऐप आईडी और एक्सेस टोकन, फिर डिवाइस खोजें (डेमो प्रोजेक्टर पर दिखाया गया)।</figcaption></figure>
   </div>
 </section>
 
@@ -357,6 +358,7 @@
 }</pre>
     <p class="capt">उदाहरण पेलोड। इनपुट बदलने वाले पेलोड में सीन फ़ील्ड की जगह <code>input</code> और <code>input_code</code> होते हैं, और पावर इवेंट में केवल <code>event</code>, <code>projector</code> और <code>timestamp</code> होते हैं। <code>event</code> का मान <code>power_on</code>, <code>power_off</code>, <code>input_changed</code> या <code>scene_recalled</code> में से एक होता है।</p>
     <div class="note"><b>दोबारा लिंक करने से सब ठीक हो जाते हैं।</b> अगर आप Home Assistant को नए पते पर दोबारा लिंक करते हैं, तो ऐप उसकी ओर इशारा करने वाले हर वेबहुक को एक साथ अपडेट कर देता है, इसलिए इंस्टेंस के बदलने का मतलब हर एक को हाथ से एडिट करना नहीं है।</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/13-webhooks.png" alt="Projector Pilot की Webhooks स्क्रीन में नया ट्रिगर शीट: इवेंट, Home Assistant या Any URL, एक वेबहुक आईडी और वैकल्पिक पेलोड" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>वेबहुक ट्रिगर जोड़ना: इवेंट चुनें, Home Assistant या Any URL, फिर वेबहुक आईडी और वैकल्पिक पेलोड भरें।</figcaption></figure>
   </div>
 </section>
 

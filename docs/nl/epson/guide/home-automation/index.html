@@ -330,6 +330,7 @@
       <li>Bouw <b>Rule Machine</b>-regels op dat apparaat zoals bij elk ander apparaat - de status van de projector stuurt ze aan.</li>
     </ol>
     <div class="note"><b>Alleen wat het apparaat accepteert.</b> De app stuurt een projectorwaarde alleen naar Hubitat als het gekozen apparaat dat commando ondersteunt, dus hij pusht nooit iets wat het apparaat zou weigeren.</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/12-hubitat.png" alt="Het Hubitat-scherm in Projector Pilot met de velden Hubadres, Maker API-app-ID en Toegangstoken en de knop Apparaat zoeken" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>Het Hubitat-scherm: hubadres, Maker API-app-ID en toegangstoken, daarna Apparaat zoeken (getoond op de demoprojector).</figcaption></figure>
   </div>
 </section>
 
@@ -357,6 +358,7 @@
 }</pre>
     <p class="capt">Voorbeeldpayload. Een ingangswijziging bevat <code>input</code> en <code>input_code</code> in plaats van de scènevelden, en een aan/uit-gebeurtenis bevat alleen <code>event</code>, <code>projector</code> en <code>timestamp</code>. De waarde <code>event</code> is een van <code>power_on</code>, <code>power_off</code>, <code>input_changed</code> of <code>scene_recalled</code>.</p>
     <div class="note"><b>Opnieuw koppelen lost ze allemaal op.</b> Als je Home Assistant opnieuw koppelt op een nieuw adres, werkt de app alle webhooks die ernaar wijzen in één keer bij, dus een verhuisde instantie betekent niet dat je ze elk met de hand moet aanpassen.</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/13-webhooks.png" alt="Het blad Nieuwe trigger in het scherm Webhooks van Projector Pilot: de gebeurtenis, Home Assistant of Elke URL, een webhook-ID en een optionele payload" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>Een webhooktrigger toevoegen: kies de gebeurtenis, Home Assistant of Elke URL, en geef dan het webhook-ID en een optionele payload op.</figcaption></figure>
   </div>
 </section>
 

@@ -330,6 +330,7 @@
       <li>Будуйте правила <b>Rule Machine</b> для цього пристрою так, як для будь-якого іншого - ними керує стан проєктора.</li>
     </ol>
     <div class="note"><b>Лише те, що приймає пристрій.</b> Застосунок надсилає значення проєктора в Hubitat лише тоді, коли вибраний пристрій підтримує цю команду, тож він ніколи не штовхає те, що пристрій відхилить.</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/12-hubitat.png" alt="Екран Hubitat у Projector Pilot з полями Адреса хаба, ID застосунку Maker API і Токен доступу та кнопкою Знайти пристрій" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>Екран Hubitat: адреса хаба, ID застосунку Maker API і токен доступу, потім Знайти пристрій (показано на демопроєкторі).</figcaption></figure>
   </div>
 </section>
 
@@ -357,6 +358,7 @@
 }</pre>
     <p class="capt">Приклад корисного навантаження. Зміна входу містить <code>input</code> і <code>input_code</code> замість полів сцени, а подія живлення містить лише <code>event</code>, <code>projector</code> і <code>timestamp</code>. Значення <code>event</code> - одне з <code>power_on</code>, <code>power_off</code>, <code>input_changed</code> або <code>scene_recalled</code>.</p>
     <div class="note"><b>Повторне прив'язування виправляє все.</b> Якщо ви повторно прив'язуєте Home Assistant за новою адресою, застосунок одразу оновлює кожен вебхук, що вказує на нього, тож переїзд екземпляра не означає редагування кожного вручну.</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/13-webhooks.png" alt="Аркуш Новий тригер на екрані Webhooks у Projector Pilot: подія, Home Assistant або Будь-яка URL-адреса, ID вебхука та необов'язкове корисне навантаження" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>Додавання тригера вебхука: виберіть подію, Home Assistant або Будь-яку URL-адресу, потім ID вебхука та необов'язкове корисне навантаження.</figcaption></figure>
   </div>
 </section>
 

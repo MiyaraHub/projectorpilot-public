@@ -330,6 +330,7 @@
       <li>像对待其他设备一样，针对该设备构建 <b>Rule Machine</b> 规则，投影机的状态会驱动这些规则。</li>
     </ol>
     <div class="note"><b>只发送设备接受的内容。</b>只有当所选设备支持相应命令时，应用才会把投影机的值发送到 Hubitat，所以绝不会推送设备会拒绝的内容。</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/12-hubitat.png" alt="Projector Pilot 中的 Hubitat 界面，包含 Hub 地址、Maker API 应用 ID 和访问令牌字段以及查找设备按钮" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>Hubitat 界面：Hub 地址、Maker API 应用 ID 和访问令牌，然后点按查找设备（显示于演示投影机）。</figcaption></figure>
   </div>
 </section>
 
@@ -357,6 +358,7 @@
 }</pre>
     <p class="capt">示例负载。信号源变更会携带 <code>input</code> 和 <code>input_code</code>，而不是场景字段；电源事件只携带 <code>event</code>、<code>projector</code> 和 <code>timestamp</code>。<code>event</code> 的值为 <code>power_on</code>、<code>power_off</code>、<code>input_changed</code> 或 <code>scene_recalled</code> 之一。</p>
     <div class="note"><b>重新关联可一次解决所有问题。</b>如果您把 Home Assistant 重新关联到新的地址，应用会一次性更新所有指向它的 Webhook，所以实例迁移后，您不必逐个手动修改。</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/13-webhooks.png" alt="Projector Pilot Webhooks 界面中的新建触发器面板：事件、Home Assistant 或任意 URL、Webhook ID 以及可选的载荷" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>添加 Webhook 触发器：选择事件、Home Assistant 或任意 URL，然后填写 Webhook ID 和可选的载荷。</figcaption></figure>
   </div>
 </section>
 

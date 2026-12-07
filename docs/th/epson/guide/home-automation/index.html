@@ -330,6 +330,7 @@
       <li>สร้างกฎ<b>Rule Machine</b>กับอุปกรณ์นั้นเหมือนอุปกรณ์อื่นๆ โดยสถานะของโปรเจกเตอร์เป็นตัวขับเคลื่อนกฎ</li>
     </ol>
     <div class="note"><b>เฉพาะสิ่งที่อุปกรณ์รับได้</b> แอปส่งค่าของโปรเจกเตอร์ไปยัง Hubitat ก็ต่อเมื่ออุปกรณ์ที่เลือกรองรับคำสั่งนั้น จึงไม่ส่งสิ่งที่อุปกรณ์จะปฏิเสธ</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/12-hubitat.png" alt="หน้าจอ Hubitat ใน Projector Pilot พร้อมช่องที่อยู่ฮับ รหัสแอป Maker API และโทเคนการเข้าถึง และปุ่มค้นหาอุปกรณ์" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>หน้าจอ Hubitat: ที่อยู่ฮับ รหัสแอป Maker API และโทเคนการเข้าถึง จากนั้นค้นหาอุปกรณ์ (แสดงบนโปรเจกเตอร์สาธิต)</figcaption></figure>
   </div>
 </section>
 
@@ -357,6 +358,7 @@
 }</pre>
     <p class="capt">ตัวอย่าง payload การเปลี่ยนอินพุตจะมี <code>input</code> และ <code>input_code</code> แทนช่องของฉาก และเหตุการณ์เปิดปิดจะมีเพียง <code>event</code>, <code>projector</code> และ <code>timestamp</code> ค่า <code>event</code> เป็นหนึ่งใน <code>power_on</code>, <code>power_off</code>, <code>input_changed</code> หรือ <code>scene_recalled</code></p>
     <div class="note"><b>เชื่อมโยงใหม่แก้ได้ทั้งหมด</b> หากคุณเชื่อมโยง Home Assistant ใหม่ที่ที่อยู่ใหม่ แอปจะอัปเดตทุกWebhooksที่ชี้ไปที่มันในคราวเดียว การย้ายอินสแตนซ์จึงไม่ต้องแก้ทีละอัน</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/13-webhooks.png" alt="แผ่นทริกเกอร์ใหม่ในหน้าจอ Webhooks ของ Projector Pilot: เหตุการณ์ Home Assistant หรือ URL ใดก็ได้ รหัส webhook และเพย์โหลดที่ไม่บังคับ" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>การเพิ่มทริกเกอร์ webhook: เลือกเหตุการณ์ Home Assistant หรือ URL ใดก็ได้ จากนั้นใส่รหัส webhook และเพย์โหลดที่ไม่บังคับ</figcaption></figure>
   </div>
 </section>
 

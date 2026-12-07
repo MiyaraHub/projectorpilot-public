@@ -330,6 +330,7 @@
       <li>בנו כללי <b>Rule Machine</b> מול המכשיר הזה כמו מול כל מכשיר אחר - מצב המקרן מפעיל אותם.</li>
     </ol>
     <div class="note"><b>רק מה שהמכשיר מקבל.</b> האפליקציה שולחת ערך מקרן אל Hubitat רק כשהמכשיר שנבחר תומך בפקודה הזו, כך שהיא אף פעם לא דוחפת משהו שהמכשיר היה דוחה.</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/12-hubitat.png" alt="מסך Hubitat ב-Projector Pilot עם השדות כתובת ה-hub, מזהה אפליקציית Maker API ואסימון גישה, והכפתור איתור מכשיר" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>מסך Hubitat: כתובת ה-hub, מזהה אפליקציית Maker API ואסימון גישה, ואז איתור מכשיר (מוצג על מקרן ההדגמה).</figcaption></figure>
   </div>
 </section>
 
@@ -357,6 +358,7 @@
 }</pre>
     <p class="capt">דוגמה למטען. שינוי קלט נושא את <code>input</code> ו-<code>input_code</code> במקום שדות הסצנה, ואירוע הפעלה נושא רק את <code>event</code>, <code>projector</code> ו-<code>timestamp</code>. הערך <code>event</code> הוא אחד מ-<code>power_on</code>, <code>power_off</code>, <code>input_changed</code> או <code>scene_recalled</code>.</p>
     <div class="note"><b>קישור מחדש מתקן את כולם.</b> אם מקשרים מחדש את Home Assistant לכתובת חדשה, האפליקציה מעדכנת בבת אחת כל webhook שמצביע עליו, כך שמופע שהוזז לא אומר לערוך כל אחד ביד.</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/13-webhooks.png" alt="הגיליון טריגר חדש במסך ה-Webhooks של Projector Pilot: האירוע, Home Assistant או Any URL, מזהה webhook ו-payload אופציונלי" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>הוספת טריגר webhook: בחרו את האירוע, Home Assistant או Any URL, ואז את מזהה ה-webhook ו-payload אופציונלי.</figcaption></figure>
   </div>
 </section>
 

@@ -330,6 +330,7 @@
       <li><b>Rule Machine</b> kurallarını bu cihaza karşı diğer cihazlarda yaptığınız gibi oluşturun - projektörün durumu onları yönetir.</li>
     </ol>
     <div class="note"><b>Yalnızca cihazın kabul ettiği.</b> Uygulama Hubitat'a bir projektör değerini yalnızca seçilen cihaz o komutu desteklediğinde gönderir; böylece cihazın reddedeceği bir şeyi asla göndermez.</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/12-hubitat.png" alt="Projector Pilot'taki Hubitat ekranı: Hub adresi, Maker API uygulama kimliği ve Erişim jetonu alanları ile Cihazı bul düğmesi" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>Hubitat ekranı: hub adresi, Maker API uygulama kimliği ve erişim jetonu, ardından Cihazı bul (demo projektörde gösteriliyor).</figcaption></figure>
   </div>
 </section>
 
@@ -357,6 +358,7 @@
 }</pre>
     <p class="capt">Örnek yük. Bir giriş değişikliği sahne alanları yerine <code>input</code> ve <code>input_code</code> taşır, bir güç olayı ise yalnızca <code>event</code>, <code>projector</code> ve <code>timestamp</code> taşır. <code>event</code> değeri <code>power_on</code>, <code>power_off</code>, <code>input_changed</code> veya <code>scene_recalled</code> değerlerinden biridir.</p>
     <div class="note"><b>Yeniden bağlamak hepsini düzeltir.</b> Home Assistant'ı yeni bir adreste yeniden bağlarsanız uygulama ona işaret eden her webhook'u tek seferde günceller; yani taşınmış bir örnek, her birini elle düzenlemek anlamına gelmez.</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/13-webhooks.png" alt="Projector Pilot Webhooks ekranındaki Yeni tetikleyici sayfası: olay, Home Assistant veya Herhangi bir URL, bir webhook kimliği ve isteğe bağlı bir yük" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>Webhook tetikleyicisi ekleme: olayı, Home Assistant veya Herhangi bir URL'yi seçin, ardından webhook kimliğini ve isteğe bağlı bir yükü girin.</figcaption></figure>
   </div>
 </section>
 

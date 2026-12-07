@@ -330,6 +330,7 @@
       <li>Sestavte pravidla <b>Rule Machine</b> proti tomuto zařízení jako u jakéhokoli jiného - řídí je stav projektoru.</li>
     </ol>
     <div class="note"><b>Jen to, co zařízení přijímá.</b> Aplikace posílá hodnotu projektoru do Hubitat jen tehdy, když zvolené zařízení daný příkaz podporuje, takže nikdy nepošle něco, co by zařízení odmítlo.</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/12-hubitat.png" alt="Obrazovka Hubitat v Projector Pilot s poli Adresa hubu, ID aplikace Maker API a Přístupový token a tlačítkem Najít zařízení" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>Obrazovka Hubitat: adresa hubu, ID aplikace Maker API a přístupový token, poté Najít zařízení (zobrazeno na demo projektoru).</figcaption></figure>
   </div>
 </section>
 
@@ -357,6 +358,7 @@
 }</pre>
     <p class="capt">Příklad dat. Změna vstupu nese <code>input</code> a <code>input_code</code> místo polí scény a událost napájení nese jen <code>event</code>, <code>projector</code> a <code>timestamp</code>. Hodnota <code>event</code> je jedna z <code>power_on</code>, <code>power_off</code>, <code>input_changed</code> nebo <code>scene_recalled</code>.</p>
     <div class="note"><b>Opětovné propojení opraví všechny.</b> Pokud Home Assistant znovu propojíte na novou adresu, aplikace aktualizuje najednou všechny webhooky, které na něj míří, takže přesunutá instance neznamená ruční úpravu každého z nich.</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/13-webhooks.png" alt="List Nový spouštěč na obrazovce Webhooky v Projector Pilot: událost, Home Assistant nebo Libovolná URL, ID webhooku a volitelný obsah" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>Přidání spouštěče webhooku: vyberte událost, Home Assistant nebo Libovolnou URL, poté ID webhooku a volitelný obsah.</figcaption></figure>
   </div>
 </section>
 

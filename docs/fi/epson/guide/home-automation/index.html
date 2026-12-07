@@ -330,6 +330,7 @@
       <li>Rakenna <b>Rule Machine</b> -säännöt kyseisen laitteen pohjalta kuten minkä tahansa muun - projektorin tila ohjaa niitä.</li>
     </ol>
     <div class="note"><b>Vain se, minkä laite hyväksyy.</b> Sovellus lähettää projektorin arvon Hubitatiin vain, kun valittu laite tukee kyseistä komentoa, joten se ei koskaan työnnä mitään, minkä laite hylkäisi.</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/12-hubitat.png" alt="Projector Pilotin Hubitat-näkymä, jossa Hubin osoite-, Maker API -sovelluksen tunnus- ja Käyttötunnus-kentät sekä Etsi laite -painike" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>Hubitat-näkymä: hubin osoite, Maker API -sovelluksen tunnus ja käyttötunnus, sitten Etsi laite (näytetty demoprojektorilla).</figcaption></figure>
   </div>
 </section>
 
@@ -357,6 +358,7 @@
 }</pre>
     <p class="capt">Esimerkkisisältö. Tulon vaihto sisältää kentät <code>input</code> ja <code>input_code</code> kohtauskenttien sijaan, ja virtatapahtuma sisältää vain kentät <code>event</code>, <code>projector</code> ja <code>timestamp</code>. Arvo <code>event</code> on yksi arvoista <code>power_on</code>, <code>power_off</code>, <code>input_changed</code> tai <code>scene_recalled</code>.</p>
     <div class="note"><b>Uudelleenyhdistäminen korjaa kaikki.</b> Jos yhdistät Home Assistantin uudelleen uudessa osoitteessa, sovellus päivittää kaikki siihen osoittavat webhookit kerralla, joten siirretty instanssi ei tarkoita jokaisen muokkaamista käsin.</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/13-webhooks.png" alt="Uusi laukaisin -taulu Projector Pilotin Webhookit-näkymässä: tapahtuma, Home Assistant tai Mikä tahansa URL, webhook-tunnus ja valinnainen hyötykuorma" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>Webhook-laukaisimen lisääminen: valitse tapahtuma, Home Assistant tai Mikä tahansa URL, sitten webhook-tunnus ja valinnainen hyötykuorma.</figcaption></figure>
   </div>
 </section>
 

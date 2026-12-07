@@ -330,6 +330,7 @@
       <li>ابنِ قواعد <b>Rule Machine</b> على ذلك الجهاز كما تفعل مع أي جهاز آخر - فحالة جهاز العرض هي التي تحركها.</li>
     </ol>
     <div class="note"><b>ما يقبله الجهاز فقط.</b> لا يرسل التطبيق قيمة من جهاز العرض إلى Hubitat إلا إذا كان الجهاز المختار يدعم ذلك الأمر، فلا يدفع أبدًا شيئًا قد يرفضه الجهاز.</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/12-hubitat.png" alt="شاشة Hubitat في Projector Pilot مع حقول عنوان المحور ومعرّف تطبيق Maker API ورمز الوصول وزر العثور على الجهاز" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>شاشة Hubitat: عنوان المحور ومعرّف تطبيق Maker API ورمز الوصول، ثم العثور على الجهاز (ظاهرة على جهاز العرض التجريبي).</figcaption></figure>
   </div>
 </section>
 
@@ -357,6 +358,7 @@
 }</pre>
     <p class="capt">حمولة مثال. يحمل تغيير الإدخال <code>input</code> و<code>input_code</code> بدلًا من حقول المشهد، ولا يحمل حدث التشغيل سوى <code>event</code> و<code>projector</code> و<code>timestamp</code>. قيمة <code>event</code> هي واحدة من <code>power_on</code> أو <code>power_off</code> أو <code>input_changed</code> أو <code>scene_recalled</code>.</p>
     <div class="note"><b>إعادة الربط تصلحها كلها.</b> إن أعدت ربط Home Assistant بعنوان جديد، يحدّث التطبيق كل Webhook يشير إليه دفعة واحدة، فنقل النسخة لا يعني تعديل كل واحد يدويًا.</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/13-webhooks.png" alt="ورقة المشغّل الجديد في شاشة Webhooks في Projector Pilot: الحدث، وHome Assistant أو أي عنوان URL، ومعرّف webhook وحمولة اختيارية" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>إضافة مشغّل webhook: اختر الحدث، وHome Assistant أو أي عنوان URL، ثم معرّف webhook وحمولة اختيارية.</figcaption></figure>
   </div>
 </section>
 

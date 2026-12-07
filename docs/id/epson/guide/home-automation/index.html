@@ -330,6 +330,7 @@
       <li>Buat aturan <b>Rule Machine</b> terhadap perangkat itu seperti perangkat lainnya - status proyektor yang menggerakkannya.</li>
     </ol>
     <div class="note"><b>Hanya yang diterima perangkat.</b> Aplikasi mengirim nilai proyektor ke Hubitat hanya jika perangkat yang dipilih mendukung perintah itu, sehingga tidak pernah mendorong sesuatu yang akan ditolak perangkat.</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/12-hubitat.png" alt="Layar Hubitat di Projector Pilot dengan kolom Alamat hub, ID aplikasi Maker API, dan Token akses, serta tombol Temukan perangkat" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>Layar Hubitat: alamat hub, ID aplikasi Maker API, dan token akses, lalu Temukan perangkat (ditampilkan pada proyektor demo).</figcaption></figure>
   </div>
 </section>
 
@@ -357,6 +358,7 @@
 }</pre>
     <p class="capt">Contoh payload. Perubahan input membawa <code>input</code> dan <code>input_code</code> sebagai ganti kolom adegan, dan peristiwa daya hanya membawa <code>event</code>, <code>projector</code>, dan <code>timestamp</code>. Nilai <code>event</code> adalah salah satu dari <code>power_on</code>, <code>power_off</code>, <code>input_changed</code>, atau <code>scene_recalled</code>.</p>
     <div class="note"><b>Menautkan ulang memperbaiki semuanya.</b> Jika Anda menautkan ulang Home Assistant ke alamat baru, aplikasi memperbarui semua webhook yang mengarah ke sana sekaligus, sehingga instans yang pindah tidak berarti mengedit satu per satu secara manual.</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/13-webhooks.png" alt="Lembar Pemicu baru di layar Webhook Projector Pilot: peristiwa, Home Assistant atau Any URL, ID webhook, dan payload opsional" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>Menambahkan pemicu webhook: pilih peristiwa, Home Assistant atau Any URL, lalu ID webhook dan payload opsional.</figcaption></figure>
   </div>
 </section>
 

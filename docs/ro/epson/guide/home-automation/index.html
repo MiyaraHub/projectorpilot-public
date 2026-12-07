@@ -330,6 +330,7 @@
       <li>Construiește reguli <b>Rule Machine</b> pentru acel dispozitiv așa cum ai face pentru oricare altul - starea proiectorului le conduce.</li>
     </ol>
     <div class="note"><b>Doar ce acceptă dispozitivul.</b> Aplicația trimite o valoare a proiectorului către Hubitat doar când dispozitivul ales suportă acea comandă, așa că nu trimite niciodată ceva ce dispozitivul ar respinge.</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/12-hubitat.png" alt="Ecranul Hubitat din Projector Pilot, cu câmpurile Adresa hub-ului, ID aplicație Maker API și Token de acces și butonul Găsește dispozitivul" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>Ecranul Hubitat: adresa hub-ului, ID-ul aplicației Maker API și tokenul de acces, apoi Găsește dispozitivul (afișat pe proiectorul demo).</figcaption></figure>
   </div>
 </section>
 
@@ -357,6 +358,7 @@
 }</pre>
     <p class="capt">Exemplu de payload. O schimbare de intrare conține <code>input</code> și <code>input_code</code> în locul câmpurilor scenei, iar un eveniment de pornire conține doar <code>event</code>, <code>projector</code> și <code>timestamp</code>. Valoarea <code>event</code> este una dintre <code>power_on</code>, <code>power_off</code>, <code>input_changed</code> sau <code>scene_recalled</code>.</p>
     <div class="note"><b>Reconectarea le repară pe toate.</b> Dacă reconectezi Home Assistant la o adresă nouă, aplicația actualizează dintr-odată toate webhook-urile care îl vizează, așa că mutarea instanței nu înseamnă să editezi fiecare webhook manual.</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/13-webhooks.png" alt="Foaia Declanșator nou din ecranul Webhook-uri din Projector Pilot: evenimentul, Home Assistant sau Orice URL, un ID de webhook și o încărcătură opțională" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>Adăugarea unui declanșator webhook: alege evenimentul, Home Assistant sau Orice URL, apoi ID-ul webhook-ului și o încărcătură opțională.</figcaption></figure>
   </div>
 </section>
 

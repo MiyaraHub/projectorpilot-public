@@ -330,6 +330,7 @@
       <li>像處理其他裝置一樣，針對該裝置建立 <b>Rule Machine</b> 規則，由投影機的狀態來驅動它們。</li>
     </ol>
     <div class="note"><b>只傳送裝置接受的內容。</b>只有在所選裝置支援該指令時，App 才會把投影機的值傳送到 Hubitat，因此絕不會推送裝置會拒絕的內容。</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/12-hubitat.png" alt="Projector Pilot 中的 Hubitat 畫面，包含 Hub 位址、Maker API 應用程式 ID 與存取權杖欄位以及尋找裝置按鈕" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>Hubitat 畫面：Hub 位址、Maker API 應用程式 ID 與存取權杖，然後點選尋找裝置（顯示於示範投影機）。</figcaption></figure>
   </div>
 </section>
 
@@ -357,6 +358,7 @@
 }</pre>
     <p class="capt">範例酬載。輸入變更會帶有 <code>input</code> 與 <code>input_code</code>,而不是情境欄位;電源事件則只帶有 <code>event</code>、<code>projector</code> 與 <code>timestamp</code>。<code>event</code> 的值為 <code>power_on</code>、<code>power_off</code>、<code>input_changed</code> 或 <code>scene_recalled</code> 其中之一。</p>
     <div class="note"><b>重新連結即可全部修復。</b>如果您把 Home Assistant 重新連結到新位址，App 會一次更新所有指向它的 Webhook，因此搬移執行個體並不代表要逐一手動編輯。</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/13-webhooks.png" alt="Projector Pilot Webhooks 畫面中的新增觸發條件面板：事件、Home Assistant 或任何網址、Webhook ID 以及選用的承載資料" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>新增 Webhook 觸發條件：選擇事件、Home Assistant 或任何網址，然後填寫 Webhook ID 與選用的承載資料。</figcaption></figure>
   </div>
 </section>
 

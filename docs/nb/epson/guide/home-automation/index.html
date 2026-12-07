@@ -330,6 +330,7 @@
       <li>Bygg <b>Rule Machine</b>-regler mot den enheten på samme måte som mot alle andre - prosjektorens tilstand styrer dem.</li>
     </ol>
     <div class="note"><b>Bare det enheten godtar.</b> Appen sender en prosjektorverdi til Hubitat bare når den valgte enheten støtter den kommandoen, så den presser aldri noe enheten ville avvist.</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/12-hubitat.png" alt="Hubitat-skjermen i Projector Pilot med feltene Hub-adresse, Maker API-app-ID og Tilgangstoken og knappen Finn enhet" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>Hubitat-skjermen: Hub-adresse, Maker API-app-ID og tilgangstoken, deretter Finn enhet (vist på demoprojektoren).</figcaption></figure>
   </div>
 </section>
 
@@ -357,6 +358,7 @@
 }</pre>
     <p class="capt">Eksempel på nyttelast. En inngangsendring bærer <code>input</code> og <code>input_code</code> i stedet for scenefeltene, og en strømhendelse bærer bare <code>event</code>, <code>projector</code> og <code>timestamp</code>. Verdien <code>event</code> er én av <code>power_on</code>, <code>power_off</code>, <code>input_changed</code> eller <code>scene_recalled</code>.</p>
     <div class="note"><b>Å koble til på nytt fikser alle.</b> Hvis du kobler Home Assistant til på nytt på en ny adresse, oppdaterer appen alle webhooks som peker dit på én gang, så en flyttet instans betyr ikke at du må redigere hver enkelt for hånd.</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/13-webhooks.png" alt="Arket Ny utløser i Webhooks-skjermen i Projector Pilot: hendelsen, Home Assistant eller Enhver URL, en webhook-ID og en valgfri nyttelast" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>Legge til en webhook-utløser: velg hendelsen, Home Assistant eller Enhver URL, deretter webhook-ID-en og en valgfri nyttelast.</figcaption></figure>
   </div>
 </section>
 

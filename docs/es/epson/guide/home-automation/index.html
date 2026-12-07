@@ -330,6 +330,7 @@
       <li>Crea reglas de <b>Rule Machine</b> sobre ese dispositivo como harías con cualquier otro - el estado del proyector las activa.</li>
     </ol>
     <div class="note"><b>Solo lo que el dispositivo acepta.</b> La app envía un valor del proyector a Hubitat solo cuando el dispositivo elegido admite ese comando, así que nunca empuja algo que el dispositivo rechazaría.</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/12-hubitat.png" alt="La pantalla Hubitat de Projector Pilot con los campos Dirección del hub, ID de la app Maker API y Token de acceso y el botón Buscar dispositivo" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>La pantalla Hubitat: dirección del hub, ID de la app Maker API y token de acceso, y luego Buscar dispositivo (mostrada en el proyector de demostración).</figcaption></figure>
   </div>
 </section>
 
@@ -357,6 +358,7 @@
 }</pre>
     <p class="capt">Ejemplo de payload. Un cambio de entrada lleva <code>input</code> y <code>input_code</code> en lugar de los campos de escena, y un evento de encendido lleva solo <code>event</code>, <code>projector</code> y <code>timestamp</code>. El valor <code>event</code> es uno de <code>power_on</code>, <code>power_off</code>, <code>input_changed</code> o <code>scene_recalled</code>.</p>
     <div class="note"><b>Volver a vincular lo arregla todo.</b> Si vuelves a vincular Home Assistant en una dirección nueva, la app actualiza de una vez todos los webhooks que apuntan a ella, así que mover una instancia no significa editar cada uno a mano.</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/13-webhooks.png" alt="La hoja Nuevo disparador en la pantalla Webhooks de Projector Pilot: el evento, Home Assistant o Cualquier URL, un ID de webhook y una carga opcional" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>Añadir un disparador de webhook: elija el evento, Home Assistant o Cualquier URL, y luego el ID de webhook y una carga opcional.</figcaption></figure>
   </div>
 </section>
 

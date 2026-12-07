@@ -330,6 +330,7 @@
       <li>Создавайте правила <b>Rule Machine</b> для этого устройства так же, как для любого другого - ими управляет состояние проектора.</li>
     </ol>
     <div class="note"><b>Только то, что принимает устройство.</b> Приложение отправляет значение проектора в Hubitat, только если выбранное устройство поддерживает такую команду, поэтому оно никогда не отправит то, что устройство отклонит.</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/12-hubitat.png" alt="Экран Hubitat в Projector Pilot с полями «Адрес хаба», «ID приложения Maker API» и «Токен доступа» и кнопкой «Найти устройство»" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>Экран Hubitat: адрес хаба, ID приложения Maker API и токен доступа, затем «Найти устройство» (показано на демо-проекторе).</figcaption></figure>
   </div>
 </section>
 
@@ -357,6 +358,7 @@
 }</pre>
     <p class="capt">Пример данных. Смена входа несёт <code>input</code> и <code>input_code</code> вместо полей сцены, а событие питания несёт только <code>event</code>, <code>projector</code> и <code>timestamp</code>. Значение <code>event</code> - одно из <code>power_on</code>, <code>power_off</code>, <code>input_changed</code> или <code>scene_recalled</code>.</p>
     <div class="note"><b>Повторная привязка исправляет всё сразу.</b> Если вы заново привязываете Home Assistant по новому адресу, приложение сразу обновляет все вебхуки, указывающие на него, так что перенос экземпляра не означает редактирования каждого вручную.</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/13-webhooks.png" alt="Лист «Новый триггер» на экране «Вебхуки» в Projector Pilot: событие, Home Assistant или «Любой URL», ID вебхука и необязательная полезная нагрузка" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>Добавление триггера вебхука: выберите событие, Home Assistant или «Любой URL», затем ID вебхука и необязательную полезную нагрузку.</figcaption></figure>
   </div>
 </section>
 

@@ -330,6 +330,7 @@
       <li>Baue <b>Rule Machine</b>-Regeln für dieses Gerät, wie für jedes andere auch - der Status des Projektors steuert sie.</li>
     </ol>
     <div class="note"><b>Nur, was das Gerät annimmt.</b> Die App sendet einen Projektorwert nur dann an Hubitat, wenn das gewählte Gerät diesen Befehl unterstützt, und schiebt daher nie etwas hin, das das Gerät ablehnen würde.</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/12-hubitat.png" alt="Der Hubitat-Bildschirm in Projector Pilot mit den Feldern Hub-Adresse, Maker-API-App-ID und Zugriffstoken sowie der Schaltfläche Gerät suchen" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>Der Hubitat-Bildschirm: Hub-Adresse, Maker-API-App-ID und Zugriffstoken, dann Gerät suchen (gezeigt am Demo-Projektor).</figcaption></figure>
   </div>
 </section>
 
@@ -357,6 +358,7 @@
 }</pre>
     <p class="capt">Beispiel-Payload. Eine Eingangsänderung enthält <code>input</code> und <code>input_code</code> anstelle der Szenenfelder, und ein Ein/Aus-Ereignis enthält nur <code>event</code>, <code>projector</code> und <code>timestamp</code>. Der Wert <code>event</code> ist einer von <code>power_on</code>, <code>power_off</code>, <code>input_changed</code> oder <code>scene_recalled</code>.</p>
     <div class="note"><b>Neu verknüpfen behebt alle.</b> Verknüpfst du Home Assistant unter einer neuen Adresse neu, aktualisiert die App alle Webhooks, die darauf zeigen, auf einmal, sodass eine umgezogene Instanz nicht bedeutet, jeden von Hand zu bearbeiten.</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/13-webhooks.png" alt="Das Blatt Neuer Auslöser im Webhooks-Bildschirm von Projector Pilot: das Ereignis, Home Assistant oder Beliebige URL, eine Webhook-ID und eine optionale Nutzlast" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>Einen Webhook-Auslöser hinzufügen: Wählen Sie das Ereignis, Home Assistant oder Beliebige URL, dann die Webhook-ID und eine optionale Nutzlast.</figcaption></figure>
   </div>
 </section>
 

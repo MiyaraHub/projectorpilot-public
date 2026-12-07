@@ -330,6 +330,7 @@
       <li>Crea regole <b>Rule Machine</b> su quel dispositivo come faresti con qualsiasi altro: è lo stato del proiettore a guidarle.</li>
     </ol>
     <div class="note"><b>Solo ciò che il dispositivo accetta.</b> L'app invia un valore del proiettore a Hubitat solo quando il dispositivo scelto supporta quel comando, quindi non spinge mai qualcosa che il dispositivo rifiuterebbe.</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/12-hubitat.png" alt="La schermata Hubitat di Projector Pilot con i campi Indirizzo hub, ID app Maker API e Token di accesso e il pulsante Trova dispositivo" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>La schermata Hubitat: indirizzo hub, ID app Maker API e token di accesso, poi Trova dispositivo (mostrata sul proiettore demo).</figcaption></figure>
   </div>
 </section>
 
@@ -357,6 +358,7 @@
 }</pre>
     <p class="capt">Payload di esempio. Un cambio di ingresso porta <code>input</code> e <code>input_code</code> al posto dei campi della scena, e un evento di accensione porta solo <code>event</code>, <code>projector</code> e <code>timestamp</code>. Il valore <code>event</code> è uno tra <code>power_on</code>, <code>power_off</code>, <code>input_changed</code> o <code>scene_recalled</code>.</p>
     <div class="note"><b>Ricollegare risolve tutto.</b> Se ricolleghi Home Assistant a un nuovo indirizzo, l'app aggiorna in un colpo solo tutti i webhook che puntano a esso, quindi spostare l'istanza non significa modificarli uno per uno a mano.</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/13-webhooks.png" alt="Il foglio Nuovo trigger nella schermata Webhook di Projector Pilot: l'evento, Home Assistant o Any URL, un ID webhook e un payload facoltativo" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>Aggiunta di un trigger webhook: scegli l'evento, Home Assistant o Any URL, poi l'ID webhook e un payload facoltativo.</figcaption></figure>
   </div>
 </section>
 

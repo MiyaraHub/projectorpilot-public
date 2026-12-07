@@ -330,6 +330,7 @@
       <li>Créez des règles <b>Rule Machine</b> sur cet appareil comme pour n'importe quel autre - c'est l'état du projecteur qui les pilote.</li>
     </ol>
     <div class="note"><b>Seulement ce que l'appareil accepte.</b> L'appli n'envoie une valeur de projecteur à Hubitat que si l'appareil choisi prend en charge cette commande, et ne pousse donc jamais quelque chose que l'appareil rejetterait.</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/12-hubitat.png" alt="L'écran Hubitat de Projector Pilot avec les champs Adresse du hub, ID de l'app Maker API et Jeton d'accès, et le bouton Trouver l'appareil" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>L'écran Hubitat : adresse du hub, ID de l'app Maker API et jeton d'accès, puis Trouver l'appareil (affiché sur le projecteur de démo).</figcaption></figure>
   </div>
 </section>
 
@@ -357,6 +358,7 @@
 }</pre>
     <p class="capt">Exemple de charge utile. Un changement d'entrée porte <code>input</code> et <code>input_code</code> au lieu des champs de scène, et un événement d'alimentation porte seulement <code>event</code>, <code>projector</code> et <code>timestamp</code>. La valeur <code>event</code> est l'une de <code>power_on</code>, <code>power_off</code>, <code>input_changed</code> ou <code>scene_recalled</code>.</p>
     <div class="note"><b>Se reconnecter règle tout.</b> Si vous reliez Home Assistant à une nouvelle adresse, l'appli met à jour d'un coup tous les webhooks qui pointent vers lui, donc déplacer une instance ne signifie pas modifier chacun à la main.</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/13-webhooks.png" alt="La feuille Nouveau déclencheur de l'écran Webhooks de Projector Pilot : l'événement, Home Assistant ou Any URL, un ID de webhook et une charge utile facultative" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>Ajout d'un déclencheur webhook : choisissez l'événement, Home Assistant ou Any URL, puis l'ID du webhook et une charge utile facultative.</figcaption></figure>
   </div>
 </section>
 

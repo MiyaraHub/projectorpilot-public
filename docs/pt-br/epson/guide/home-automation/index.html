@@ -330,6 +330,7 @@
       <li>Crie regras do <b>Rule Machine</b> para esse dispositivo como faria com qualquer outro - o estado do projetor as aciona.</li>
     </ol>
     <div class="note"><b>Só o que o dispositivo aceita.</b> O app só envia um valor do projetor ao Hubitat quando o dispositivo escolhido suporta esse comando, então nunca empurra algo que o dispositivo rejeitaria.</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/12-hubitat.png" alt="A tela Hubitat no Projector Pilot com os campos Endereço do hub, ID do app Maker API e Token de acesso e o botão Encontrar dispositivo" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>A tela Hubitat: endereço do hub, ID do app Maker API e token de acesso, depois Encontrar dispositivo (exibida no projetor de demonstração).</figcaption></figure>
   </div>
 </section>
 
@@ -357,6 +358,7 @@
 }</pre>
     <p class="capt">Exemplo de payload. Uma mudança de entrada traz <code>input</code> e <code>input_code</code> no lugar dos campos da cena, e um evento de energia traz apenas <code>event</code>, <code>projector</code> e <code>timestamp</code>. O valor de <code>event</code> é um entre <code>power_on</code>, <code>power_off</code>, <code>input_changed</code> ou <code>scene_recalled</code>.</p>
     <div class="note"><b>Revincular corrige todos.</b> Se você revincular o Home Assistant num novo endereço, o app atualiza de uma vez todos os webhooks que apontam para ele, então mudar de instância não significa editar cada um à mão.</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/13-webhooks.png" alt="A folha Novo gatilho na tela Webhooks do Projector Pilot: o evento, Home Assistant ou Qualquer URL, um ID de webhook e uma carga opcional" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>Adicionar um gatilho de webhook: escolha o evento, Home Assistant ou Qualquer URL, depois o ID do webhook e uma carga opcional.</figcaption></figure>
   </div>
 </section>
 

@@ -330,6 +330,7 @@
       <li>그 기기를 대상으로 다른 기기와 똑같이 <b>Rule Machine</b> 규칙을 만드세요. 프로젝터의 상태가 규칙을 구동합니다.</li>
     </ol>
     <div class="note"><b>기기가 받아들이는 것만 보냅니다.</b> 앱은 선택한 기기가 해당 명령을 지원할 때만 프로젝터 값을 Hubitat으로 보내므로, 기기가 거부할 값을 밀어 넣는 일이 없습니다.</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/12-hubitat.png" alt="Projector Pilot의 Hubitat 화면: 허브 주소, Maker API 앱 ID, 액세스 토큰 입력란과 기기 찾기 버튼" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>Hubitat 화면: 허브 주소, Maker API 앱 ID, 액세스 토큰을 입력한 다음 기기 찾기를 누릅니다(데모 프로젝터 기준).</figcaption></figure>
   </div>
 </section>
 
@@ -357,6 +358,7 @@
 }</pre>
     <p class="capt">페이로드 예시. 입력 변경에는 장면 필드 대신 <code>input</code>과 <code>input_code</code>가 포함되고, 전원 이벤트에는 <code>event</code>, <code>projector</code>, <code>timestamp</code>만 포함됩니다. <code>event</code> 값은 <code>power_on</code>, <code>power_off</code>, <code>input_changed</code> 또는 <code>scene_recalled</code> 중 하나입니다.</p>
     <div class="note"><b>다시 연결하면 모두 해결됩니다.</b> Home Assistant를 새 주소로 다시 연결하면 앱이 그 주소를 가리키는 모든 웹훅을 한꺼번에 업데이트하므로, 인스턴스를 옮겨도 하나씩 직접 수정할 필요가 없습니다.</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/13-webhooks.png" alt="Projector Pilot 웹훅 화면의 새 트리거 시트: 이벤트, Home Assistant 또는 임의 URL, 웹훅 ID, 선택 사항인 페이로드" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>웹훅 트리거 추가: 이벤트와 Home Assistant 또는 임의 URL을 선택한 다음 웹훅 ID와 선택 사항인 페이로드를 입력합니다.</figcaption></figure>
   </div>
 </section>
 

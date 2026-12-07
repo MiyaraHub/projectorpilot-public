@@ -330,6 +330,7 @@
       <li>Build <b>Rule Machine</b> rules against that device the way you would any other - the projector's state drives them.</li>
     </ol>
     <div class="note"><b>Only what the device accepts.</b> The app sends a projector value to Hubitat only when the chosen device supports that command, so it never pushes something the device would reject.</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/12-hubitat.png" alt="The Hubitat screen in Projector Pilot with Hub address, Maker API app id and Access token fields and the Find device button" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>The Hubitat screen: hub address, Maker API app id and access token, then Find device (shown on the demo projector).</figcaption></figure>
   </div>
 </section>
 
@@ -357,6 +358,7 @@
 }</pre>
     <p class="capt">Example payload. An input change carries <code>input</code> and <code>input_code</code> instead of the scene fields, and a power event carries only <code>event</code>, <code>projector</code> and <code>timestamp</code>. The <code>event</code> value is one of <code>power_on</code>, <code>power_off</code>, <code>input_changed</code> or <code>scene_recalled</code>.</p>
     <div class="note"><b>Re-linking fixes them all.</b> If you re-link Home Assistant at a new address, the app updates every webhook that points at it at once, so a moved instance does not mean editing each one by hand.</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/13-webhooks.png" alt="The New trigger sheet in the Projector Pilot Webhooks screen: the event, Home Assistant or Any URL, a webhook ID and an optional payload" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>Adding a webhook trigger: pick the event, Home Assistant or Any URL, then the webhook ID and an optional payload.</figcaption></figure>
   </div>
 </section>
 

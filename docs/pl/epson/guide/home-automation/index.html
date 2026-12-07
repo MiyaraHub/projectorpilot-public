@@ -330,6 +330,7 @@
       <li>Buduj reguły <b>Rule Machine</b> względem tego urządzenia tak jak dla każdego innego - stan projektora je napędza.</li>
     </ol>
     <div class="note"><b>Tylko to, co urządzenie akceptuje.</b> Aplikacja wysyła wartość projektora do Hubitat tylko wtedy, gdy wybrane urządzenie obsługuje to polecenie, więc nigdy nie wypycha czegoś, co urządzenie by odrzuciło.</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/12-hubitat.png" alt="Ekran Hubitat w Projector Pilot z polami Adres huba, ID aplikacji Maker API i Token dostępu oraz przyciskiem Znajdź urządzenie" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>Ekran Hubitat: adres huba, ID aplikacji Maker API i token dostępu, a następnie Znajdź urządzenie (pokazane na projektorze demo).</figcaption></figure>
   </div>
 </section>
 
@@ -357,6 +358,7 @@
 }</pre>
     <p class="capt">Przykładowy ładunek. Zmiana wejścia niesie <code>input</code> i <code>input_code</code> zamiast pól sceny, a zdarzenie zasilania niesie tylko <code>event</code>, <code>projector</code> i <code>timestamp</code>. Wartość <code>event</code> to jedna z <code>power_on</code>, <code>power_off</code>, <code>input_changed</code> lub <code>scene_recalled</code>.</p>
     <div class="note"><b>Ponowne połączenie naprawia wszystkie.</b> Jeśli ponownie połączysz Home Assistant pod nowym adresem, aplikacja aktualizuje naraz każdy webhook, który na niego wskazuje, więc przeniesiona instancja nie oznacza ręcznej edycji każdego z nich.</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/13-webhooks.png" alt="Arkusz Nowy wyzwalacz na ekranie Webhooki w Projector Pilot: zdarzenie, Home Assistant lub Dowolny adres URL, ID webhooka i opcjonalny ładunek" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>Dodawanie wyzwalacza webhooka: wybierz zdarzenie, Home Assistant lub Dowolny adres URL, a potem ID webhooka i opcjonalny ładunek.</figcaption></figure>
   </div>
 </section>
 

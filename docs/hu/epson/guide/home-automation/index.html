@@ -330,6 +330,7 @@
       <li>Építsen <b>Rule Machine</b> szabályokat arra az eszközre úgy, ahogy bármely másikra - a projektor állapota vezérli őket.</li>
     </ol>
     <div class="note"><b>Csak amit az eszköz elfogad.</b> Az alkalmazás csak akkor küld projektorértéket a Hubitat-nak, ha a kiválasztott eszköz támogatja az adott parancsot, így sosem küld olyat, amit az eszköz elutasítana.</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/12-hubitat.png" alt="A Projector Pilot Hubitat képernyője a Hub címe, a Maker API alkalmazásazonosítója és a Hozzáférési token mezőkkel, valamint az Eszköz keresése gombbal" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>A Hubitat képernyő: a hub címe, a Maker API alkalmazásazonosítója és a hozzáférési token, majd Eszköz keresése (a demóprojektoron látható).</figcaption></figure>
   </div>
 </section>
 
@@ -357,6 +358,7 @@
 }</pre>
     <p class="capt">Példa adatcsomag. A bemenetváltás a jelenetmezők helyett <code>input</code> és <code>input_code</code> értéket hordoz, a bekapcsolási esemény pedig csak <code>event</code>, <code>projector</code> és <code>timestamp</code> értéket. A <code>event</code> érték a következők egyike: <code>power_on</code>, <code>power_off</code>, <code>input_changed</code> vagy <code>scene_recalled</code>.</p>
     <div class="note"><b>Az újrakapcsolás mindet megjavítja.</b> Ha a Home Assistant-ot új címen kapcsolja újra, az alkalmazás egyszerre frissíti az összes rá mutató webhookot, így egy elköltöztetett példány nem jelenti, hogy mindegyiket kézzel kell szerkeszteni.</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/13-webhooks.png" alt="Az Új aktiváló lap a Projector Pilot Webhookok képernyőjén: az esemény, a Home Assistant vagy Any URL, egy webhookazonosító és egy opcionális payload" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>Webhook-aktiváló hozzáadása: válassza ki az eseményt, a Home Assistant vagy Any URL lehetőséget, majd a webhookazonosítót és egy opcionális payloadot.</figcaption></figure>
   </div>
 </section>
 

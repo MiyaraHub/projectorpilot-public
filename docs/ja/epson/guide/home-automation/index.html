@@ -330,6 +330,7 @@
       <li>ほかのデバイスと同じように、そのデバイスに対して<b>Rule Machine</b>のルールを作成します。プロジェクターの状態がルールを動かします。</li>
     </ol>
     <div class="note"><b>デバイスが受け付けるものだけ。</b>アプリは、選択したデバイスがそのコマンドに対応している場合にだけプロジェクターの値をHubitatに送るので、デバイスが拒否するものを送りつけることはありません。</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/12-hubitat.png" alt="Projector PilotのHubitat画面。ハブアドレス、Maker APIのアプリID、アクセストークンの入力欄とデバイスを検索ボタンが表示されています" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>Hubitat画面: ハブアドレス、Maker APIのアプリID、アクセストークンを入力して、デバイスを検索します(デモプロジェクターでの表示)。</figcaption></figure>
   </div>
 </section>
 
@@ -357,6 +358,7 @@
 }</pre>
     <p class="capt">ペイロードの例です。入力の変更ではシーンの項目の代わりに<code>input</code>と<code>input_code</code>が含まれ、電源イベントには<code>event</code>、<code>projector</code>、<code>timestamp</code>だけが含まれます。<code>event</code>の値は<code>power_on</code>、<code>power_off</code>、<code>input_changed</code>、<code>scene_recalled</code>のいずれかです。</p>
     <div class="note"><b>再リンクですべて直ります。</b>Home Assistantを新しいアドレスで再リンクすると、アプリはそれを指しているすべてのWebhookを一括で更新するので、インスタンスを移しても1つずつ手作業で編集する必要はありません。</div>
+    <figure style="margin:28px 0 0;text-align:center"><img src="/screenshots/13-webhooks.png" alt="Projector PilotのWebhook画面にある新しいトリガーシート: イベント、Home AssistantまたはAny URL、WebhookのID、任意のペイロード" style="width:250px;max-width:100%;border-radius:26px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))" width="800" height="1632" loading="lazy" decoding="async" /><figcaption>Webhookトリガーの追加: イベント、Home AssistantまたはAny URLを選び、続けてWebhookのIDと任意のペイロードを入力します。</figcaption></figure>
   </div>
 </section>
 
