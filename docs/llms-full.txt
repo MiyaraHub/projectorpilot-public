@@ -132,7 +132,7 @@ Google Play
 App Store - iPhone, iPad and Mac
 Microsoft Store
 Open the full user guide → · See Free vs Pro →
-Last updated December 6, 2026
+Last updated December 7, 2026
 
 ## Epson-Compatible Projector Remote: Supported Models - Projector Pilot
 https://projectorpilot.com/epson/compatible-projectors/
@@ -173,7 +173,7 @@ Setup steps are in Getting Started and Help & FAQ. Using a JVC projector instead
 Independent app
 Not affiliated with Epson
 Projector Pilot is an independent app by MiyaraHub Technologies LLC. It is compatible with Epson and PJLink projectors but is not affiliated with, endorsed by, or sponsored by Epson. Epson and PJLink are trademarks of their respective owners, named only to describe which projectors the app works with.
-Last updated December 6, 2026
+Last updated December 7, 2026
 
 ## User Guide for Epson & PJLink Projectors - Projector Pilot
 https://projectorpilot.com/epson/guide/
@@ -236,7 +236,7 @@ Google Play
 App Store - iPhone, iPad and Mac
 Microsoft Store
 See Free vs Pro →
-Last updated December 6, 2026
+Last updated December 7, 2026
 
 ## Projector Status Dashboard App - Projector Pilot
 https://projectorpilot.com/epson/guide/dashboard/
@@ -289,7 +289,7 @@ Keep going
 🎨 Picture
 📷 Lens
 📚 Back to guide hub
-Last updated December 6, 2026
+Last updated December 7, 2026
 If it does not work: A control I expect is missing, says Not available, or the screen says it is still checking., or the full troubleshooting page.
 
 ## Connect an Epson Projector to Your Phone - Projector Pilot
@@ -346,7 +346,7 @@ Where to go from here
 🎮 Use the remote
 🎭 Save a Scene
 📚 Back to guide hub
-Last updated December 6, 2026
+Last updated December 7, 2026
 If it does not work: Test Connection says it failed., or the full troubleshooting page.
 
 ## Home Assistant Projector Dashboard (YAML) - Projector Pilot
@@ -523,7 +523,7 @@ The scripts I expect are missing from Developer Tools › States
 Filter on projpilot rather than the full serial - it is easier to see the whole list. If a control or Scene you added recently is missing, tap Sync With HA again; it updates in place rather than requiring a fresh setup. If old, dead scripts are cluttering the list after you deleted a Scene, use Remove orphaned scripts in the app.
 My entity ID does not look like the one in this guide
 The pattern is fixed, the middle is not. Your sensor is named after your own projector's model, and every script carries your own projector's serial, not the placeholders on this page. Get both from Developer Tools › States and the app's Home Assistant screen, as in step 2, and use those instead of typing the example text.
-Last updated December 6, 2026
+Last updated December 7, 2026
 If it does not work: Home Assistant says cannot reach, link expired, or sign-in failed., or the full troubleshooting page.
 Your whole projector, on one wall
 Home Automation is a one-time add-on. No subscription, no account. One purchase unlocks it on every platform you own.
@@ -681,7 +681,7 @@ The synced scripts are missing
 The scripts are written by Sync With HA, which needs the shell_command block already pasted into configuration.yaml and Home Assistant restarted once. Run Test Connection first - it tells you whether the block is present. Then Sync again. If old, dead scripts are cluttering the list, use Remove orphaned scripts.
 A script runs in the app but not from Home Assistant when my phone is away
 That is the point of the shell_command block - it is what lets Home Assistant reach the projector's IP on its own. If it only works with the app open, the block is probably not pasted or Home Assistant was not restarted after pasting it. Confirm with Test Connection, restart Home Assistant, and Sync.
-Last updated December 6, 2026
+Last updated December 7, 2026
 If it does not work: Home Assistant says cannot reach, link expired, or sign-in failed., or the full troubleshooting page.
 Wire your projector into the whole house
 Home Automation is a one-time add-on. No subscription, no account. One purchase unlocks it on every platform you own.
@@ -765,7 +765,7 @@ Settings
 One-tap Scenes
 Lens control
 Full user guide
-Last updated December 6, 2026
+Last updated December 7, 2026
 If it does not work: Nothing here fixed it. What do I send?, or the full troubleshooting page.
 
 ## Projector Lens Shift, Focus & Zoom App - Projector Pilot
@@ -843,7 +843,7 @@ One-tap Scenes
 Settings
 Home Assistant
 Full user guide
-Last updated December 6, 2026
+Last updated December 7, 2026
 If it does not work: A control I expect is missing, says Not available, or the screen says it is still checking., or the full troubleshooting page.
 
 ## Projector Lamp & Laser Hours Tracker - Projector Pilot
@@ -892,7 +892,7 @@ Settings
 One-tap Scenes
 Home Assistant
 Full user guide
-Last updated December 6, 2026
+Last updated December 7, 2026
 If it does not work: Filter or lamp reminders never show up., or the full troubleshooting page.
 
 ## Projector Picture & Color Settings App - Projector Pilot
@@ -971,7 +971,7 @@ Keep going
 🎭 Scenes
 📊 Dashboard
 📚 Back to guide hub
-Last updated December 6, 2026
+Last updated December 7, 2026
 If it does not work: A control I expect is missing, says Not available, or the screen says it is still checking., or the full troubleshooting page.
 
 ## Projector Remote App for Epson & PJLink - Projector Pilot
@@ -1043,7 +1043,7 @@ Keep going
 📷 Lens
 📊 Dashboard
 📚 Back to guide hub
-Last updated December 6, 2026
+Last updated December 7, 2026
 If it does not work: I changed a setting but it went back, or the app says the projector refused it., or the full troubleshooting page.
 
 ## One-Tap Projector Scenes - Projector Pilot
@@ -1103,7 +1103,7 @@ Lens control
 Home Assistant
 Settings
 Full user guide
-Last updated December 6, 2026
+Last updated December 7, 2026
 If it does not work: A scene ran but said rejected, unconfirmed or not supported, or did not run., or the full troubleshooting page.
 
 ## Settings, Themes & Backup - Projector Pilot
@@ -1188,7 +1188,7 @@ Maintenance & Insights
 One-tap Scenes
 Languages
 Full user guide
-Last updated December 6, 2026
+Last updated December 7, 2026
 If it does not work: I paid but Pro is still locked., or the full troubleshooting page.
 
 ## Projector Pilot Troubleshooting: Connection, Passwords, Missing Controls
@@ -1519,7 +1519,7 @@ What to do
 Settings > Send Feedback or Report a Bug: describe what happened, tap Preview exactly what is attached, then Email support or Share report with full log.
 Alternative: Settings > About Projector Pilot > Report a Bug or Request a Feature > Download, Share or Email.
 Turn on Include network addresses and serial numbers only if support asks.
-Last updated December 6, 2026
+Last updated December 7, 2026
 
 ## Help & FAQ: Connect Your Projector - Projector Pilot
 https://projectorpilot.com/epson/help/
@@ -1592,7 +1592,7 @@ Send Feedback
 Use Send Feedback in the app to report a bug or ask a question, with the app's diagnostics attached so it can be fixed fast. Report a Bug or Request a Feature under About builds one bundle with every relevant log, ready to send.
 Read the guides
 The user guide and the Home Automation guide cover setup end to end.
-Last updated December 6, 2026
+Last updated December 7, 2026
 
 ## Projector Pilot Highlights - Projector Pilot
 https://projectorpilot.com/epson/highlights/
@@ -1646,7 +1646,7 @@ Home Assistant
 Dashboard
 Pricing
 Full user guide
-Last updated December 6, 2026
+Last updated December 7, 2026
 
 ## Epson iProjection Alternative: A Network Remote for Your Projector
 https://projectorpilot.com/epson/iprojection-alternative/
@@ -1668,7 +1668,7 @@ Then work through Troubleshooting. The app speaks Epson's ESC/VP21 on port 3629,
 Which projectors does it work with?
 It ships profiles for 24 Epson model families and still asks the projector what it supports. A projector that speaks PJLink or Epson Web Control works even if its model is not listed.
 See Compatible Projectors for the list.
-Last updated December 6, 2026
+Last updated December 7, 2026
 
 ## What Is PJLink? Projector Network Control Explained
 https://projectorpilot.com/epson/pjlink/
@@ -1693,7 +1693,7 @@ If the connection fails, Troubleshooting walks through each symptom, and the Web
 Is PJLink enough, or do I need Web Control?
 PJLink covers the basics. Lens moves, per-edge blanking, memory-slot reports and the extra signal and network readouts come from Epson Web Control, so a PJLink-only projector shows fewer controls.
 That is the app being honest: a control the projector cannot answer is not shown, and a transport that does not answer is skipped, not treated as unsupported.
-Last updated December 6, 2026
+Last updated December 7, 2026
 
 ## Pricing: Free, Pro & Home Automation - Projector Pilot
 https://projectorpilot.com/epson/pricing/
@@ -1758,7 +1758,7 @@ The sheet - A title, benefits per tier, purchase buttons, a line when you alread
 Everything your projector exposes, one purchase
 Try it free, unlock Pro when you want the deep control, add Home Automation to bring it into your smart home.
 Read the Home Automation guide → · Help & FAQ →
-Last updated December 6, 2026
+Last updated December 7, 2026
 
 ## Smart Home: Home Assistant and Hubitat, Not Alexa or HomeKit
 https://projectorpilot.com/epson/smart-home/
@@ -1783,7 +1783,7 @@ Home Assistant's own HomeKit bridge is a separate feature of Home Assistant that
 Is it a Crestron or Control4 alternative?
 No. Projector Pilot is a phone app, not a driver for a commercial control system. It has no Crestron, Control4, Savant, RTI or AMX integration, and it has no RS-232 or serial code.
 Those systems can talk to a projector directly over PJLink or ESC/VP21 on the network. See What is PJLink.
-Last updated December 6, 2026
+Last updated December 7, 2026
 
 ## Epson Web Control Password: What It Is and Where to Set It
 https://projectorpilot.com/epson/web-control-password/
@@ -1808,7 +1808,7 @@ Re-enter the password exactly as set on the projector. A refusal is a real answe
 Is the Web Control password the same as the PJLink password?
 No. A projector can hold separate passwords for remote control, PJLink and Web Control, and the app has a separate field for each.
 The PJLink page explains the other one.
-Last updated December 6, 2026
+Last updated December 7, 2026
 
 ## Projector Pilot D-ILA: JVC D-ILA Projector Remote
 https://projectorpilot.com/jvc/
@@ -1858,7 +1858,7 @@ The user guide, one page per screen.
 Free, Pro and Home Automation, all one-time purchases.
 Help and FAQ for connecting and supported models.
 Privacy: what the app sends and where.
-Last updated December 6, 2026
+Last updated December 7, 2026
 
 ## User Guide - Projector Pilot D-ILA
 https://projectorpilot.com/jvc/guide/
@@ -1921,7 +1921,7 @@ Support is discovered from the projector itself, so wording such as "on models t
 Need a hand?
 Help and support
 Stuck on a step? The Help & FAQ page covers connection problems and what each connection check result means. You can also email admin@miyarahub.com or ask on Discord, or use Send Feedback or Report a Bug in Settings.
-Last updated December 6, 2026
+Last updated December 7, 2026
 
 ## JVC Projector Dashboard - Projector Pilot D-ILA
 https://projectorpilot.com/jvc/guide/dashboard/
@@ -2003,7 +2003,7 @@ Keep going
 🎨 Picture
 🎭 Scenes
 📚 Back to guide hub
-Last updated December 6, 2026
+Last updated December 7, 2026
 
 ## Getting Started - Projector Pilot D-ILA
 https://projectorpilot.com/jvc/guide/getting-started/
@@ -2071,7 +2071,7 @@ Keep going
 🎮 Remote
 ❓ Help and FAQ
 📚 Back to guide hub
-Last updated December 6, 2026
+Last updated December 7, 2026
 
 ## Home Assistant Dashboard - Projector Pilot D-ILA
 https://projectorpilot.com/jvc/guide/home-assistant-dashboard/
@@ -2131,7 +2131,7 @@ Keep going
 🏠 Home automation
 🎭 Scenes
 📚 Back to guide hub
-Last updated December 6, 2026
+Last updated December 7, 2026
 
 ## Home Assistant Setup - Projector Pilot D-ILA
 https://projectorpilot.com/jvc/guide/home-assistant/
@@ -2193,7 +2193,7 @@ Keep going
 🏠 Home automation
 ❓ Help and FAQ
 📚 Back to guide hub
-Last updated December 6, 2026
+Last updated December 7, 2026
 
 ## Home Automation - Projector Pilot D-ILA
 https://projectorpilot.com/jvc/guide/home-automation/
@@ -2263,7 +2263,7 @@ Keep going
 🖥 Home Assistant dashboard
 🎭 Scenes
 📚 Back to guide hub
-Last updated December 6, 2026
+Last updated December 7, 2026
 
 ## Languages - Projector Pilot D-ILA
 https://projectorpilot.com/jvc/guide/languages/
@@ -2313,7 +2313,7 @@ Keep going
 🚀 Getting started
 ❓ Help and FAQ
 📚 Back to guide hub
-Last updated December 6, 2026
+Last updated December 7, 2026
 
 ## Lens and Installation - Projector Pilot D-ILA
 https://projectorpilot.com/jvc/guide/lens/
@@ -2378,7 +2378,7 @@ Keep going
 🎭 Scenes
 🎮 Remote
 📚 Back to guide hub
-Last updated December 6, 2026
+Last updated December 7, 2026
 
 ## Maintenance and Insights - Projector Pilot D-ILA
 https://projectorpilot.com/jvc/guide/maintenance/
@@ -2445,7 +2445,7 @@ Keep going
 📊 Dashboard
 💳 Pricing
 📚 Back to guide hub
-Last updated December 6, 2026
+Last updated December 7, 2026
 
 ## Picture Settings - Projector Pilot D-ILA
 https://projectorpilot.com/jvc/guide/picture/
@@ -2509,7 +2509,7 @@ Keep going
 🎭 Scenes
 🎮 Remote
 📚 Back to guide hub
-Last updated December 6, 2026
+Last updated December 7, 2026
 
 ## JVC D-ILA Remote App - Projector Pilot D-ILA
 https://projectorpilot.com/jvc/guide/remote/
@@ -2575,7 +2575,7 @@ Keep going
 📷 Lens
 📊 Dashboard
 📚 Back to guide hub
-Last updated December 6, 2026
+Last updated December 7, 2026
 
 ## Scenes - Projector Pilot D-ILA
 https://projectorpilot.com/jvc/guide/scenes/
@@ -2654,7 +2654,7 @@ Keep going
 🏠 Home automation
 ⚙ Settings
 📚 Back to guide hub
-Last updated December 6, 2026
+Last updated December 7, 2026
 
 ## Settings - Projector Pilot D-ILA
 https://projectorpilot.com/jvc/guide/settings/
@@ -2716,7 +2716,7 @@ Keep going
 🌐 Languages
 🏠 Home automation
 📚 Back to guide hub
-Last updated December 6, 2026
+Last updated December 7, 2026
 
 ## Help & FAQ - Projector Pilot D-ILA
 https://projectorpilot.com/jvc/help/
@@ -2806,7 +2806,7 @@ Keep going
 ⚙ Settings
 💰 Pricing
 📚 User guide
-Last updated December 6, 2026
+Last updated December 7, 2026
 
 ## Highlights - Projector Pilot D-ILA
 https://projectorpilot.com/jvc/highlights/
@@ -2862,7 +2862,7 @@ Keep going
 💰 Pricing
 🚀 Getting started
 ❓ Help and FAQ
-Last updated December 6, 2026
+Last updated December 7, 2026
 
 ## Pricing - Projector Pilot D-ILA
 https://projectorpilot.com/jvc/pricing/
@@ -2927,7 +2927,7 @@ Keep going
 ✨ Highlights
 📚 User guide
 ❓ Help and FAQ
-Last updated December 6, 2026
+Last updated December 7, 2026
 
 ## JVC Projector App Privacy Policy - Projector Pilot D-ILA
 https://projectorpilot.com/jvc/privacy/
@@ -2949,4 +2949,4 @@ The projector password stays in the device's secure storage, on this device only
 Contact
 Questions
 Email admin@miyarahub.com.
-Last updated December 6, 2026
+Last updated December 7, 2026
