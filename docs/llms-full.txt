@@ -53,16 +53,16 @@ UC Remote pairs over your local network, runs activities, drives the button grid
 Listed on the stores as UC Remote. Get it on Google Play.
 What is Syno Manager?
 Syno Manager shows NAS health, storage, Docker, backups and cameras at a glance, with a demo NAS to explore and one-tap connection fixes.
-Listed on the stores as Syno Manager for Synology NAS. Get it on Google Play, App Store and Syno Manager website.
+Listed on the stores as Syno Manager for Synology NAS. Get it on Google Play, App Store, Microsoft Store and Syno Manager website.
 What is AVR Maestro?
 AVR Maestro controls Denon and Marantz receivers over your local network, including multi-room for HEOS-enabled receivers, Audyssey, Dirac Live, zones, scenes and Home Assistant.
-Listed on the stores as AVR Maestro For Denon Marantz. Get it on Google Play, App Store and AVR Maestro website.
+Listed on the stores as AVR Maestro For Denon Marantz. Get it on Google Play, App Store, Microsoft Store and AVR Maestro website.
 What is UPSight?
 UPSight shows every UPS on your network in one app: battery, runtime, load and voltage live, with an alert when the power fails. It reads SNMP v1, v2c and v3 and NUT, and needs no account.
-Listed on the stores as UPSight for CyberPower Eaton. Get it on Google Play and App Store.
+Listed on the stores as UPSight for CyberPower Eaton. Get it on Google Play and App Store, Microsoft Store.
 What is Fury Path?
 Fury Path talks to your HDFury device over your own local network and puts every setting in one app, with a live signal readout for every input and output.
-Listed on the stores as FuryPath for HDFury Devices. Get it on Google Play and App Store.
+Listed on the stores as FuryPath for HDFury Devices. Get it on Google Play and App Store, Microsoft Store.
 Are these apps affiliated with the brands they control?
 No. Each app is an independent product of MiyaraHub Technologies LLC. Unfolded Circle, Synology, Denon, Marantz, CyberPower, APC, Eaton, Tripp Lite and HDFury are trademarks of their owners, named here only to say which devices an app works with.
 All MiyaraHub apps and their store pages are also listed at miyarahub.com, on the Google Play developer page and on the App Store developer page.
