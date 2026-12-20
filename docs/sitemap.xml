@@ -1139,7 +1139,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/ar/epson/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/"/>
@@ -1218,7 +1218,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/cs/epson/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/"/>
@@ -1297,7 +1297,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/da/epson/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/"/>
@@ -1376,7 +1376,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/de/epson/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/"/>
@@ -1455,7 +1455,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/el/epson/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/"/>
@@ -1673,6 +1673,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://projectorpilot.com/epson/highlights/"/>
   </url>
   <url>
+    <loc>https://projectorpilot.com/epson/home-cinema-5050ub-app/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/home-cinema-5050ub-app/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://projectorpilot.com/epson/home-cinema-5050ub-app/"/>
+  </url>
+  <url>
     <loc>https://projectorpilot.com/epson/iprojection-alternative/</loc>
     <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/iprojection-alternative/"/>
@@ -1684,13 +1690,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/ls12000-qb1000-control/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://projectorpilot.com/epson/ls12000-qb1000-control/"/>
   </url>
-  <url>
-    <loc>https://projectorpilot.com/epson/home-cinema-5050ub-app/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/home-cinema-5050ub-app/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://projectorpilot.com/epson/home-cinema-5050ub-app/"/>
-  </url>
-
   <url>
     <loc>https://projectorpilot.com/epson/pjlink/</loc>
     <lastmod>2026-12-07</lastmod>
@@ -1746,7 +1745,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/es/epson/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/"/>
@@ -1825,7 +1824,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/fi/epson/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/"/>
@@ -1904,7 +1903,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/fr/epson/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/"/>
@@ -1983,7 +1982,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/he/epson/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/"/>
@@ -2062,7 +2061,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/hi/epson/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/"/>
@@ -2141,7 +2140,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/hu/epson/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/"/>
@@ -2220,7 +2219,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/id/epson/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/"/>
@@ -2299,7 +2298,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/it/epson/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/"/>
@@ -2378,7 +2377,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/ja/epson/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/"/>
@@ -2633,7 +2632,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/ko/epson/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/"/>
@@ -2712,7 +2711,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/nb/epson/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/"/>
@@ -2791,7 +2790,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/nl/epson/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/"/>
@@ -2870,7 +2869,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/pl/epson/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/"/>
@@ -2949,7 +2948,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/pt-br/epson/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/"/>
@@ -3028,7 +3027,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/pt/epson/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/"/>
@@ -3107,7 +3106,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/ro/epson/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/"/>
@@ -3186,7 +3185,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/ru/epson/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/"/>
@@ -3265,7 +3264,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/sv/epson/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/"/>
@@ -3344,7 +3343,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/th/epson/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/"/>
@@ -3423,7 +3422,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/tr/epson/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/"/>
@@ -3502,7 +3501,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/uk/epson/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/"/>
@@ -3581,7 +3580,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/vi/epson/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/"/>
@@ -3660,7 +3659,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/zh-hans/epson/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/"/>
@@ -3739,7 +3738,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/zh-hant/epson/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/"/>
@@ -3818,7 +3817,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/ar/epson/compatible-projectors/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/compatible-projectors/"/>
@@ -4169,7 +4168,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/cs/epson/compatible-projectors/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/compatible-projectors/"/>
@@ -4520,7 +4519,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/da/epson/compatible-projectors/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/compatible-projectors/"/>
@@ -4871,7 +4870,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/de/epson/compatible-projectors/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/compatible-projectors/"/>
@@ -5222,7 +5221,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/el/epson/compatible-projectors/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/compatible-projectors/"/>
@@ -5981,7 +5980,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/es/epson/compatible-projectors/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/compatible-projectors/"/>
@@ -6332,7 +6331,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/fi/epson/compatible-projectors/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/compatible-projectors/"/>
@@ -6683,7 +6682,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/fr/epson/compatible-projectors/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/compatible-projectors/"/>
@@ -7034,7 +7033,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/he/epson/compatible-projectors/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/compatible-projectors/"/>
@@ -7385,7 +7384,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/hi/epson/compatible-projectors/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/compatible-projectors/"/>
@@ -7736,7 +7735,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/hu/epson/compatible-projectors/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/compatible-projectors/"/>
@@ -8087,7 +8086,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/id/epson/compatible-projectors/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/compatible-projectors/"/>
@@ -8438,7 +8437,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/it/epson/compatible-projectors/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/compatible-projectors/"/>
@@ -8789,7 +8788,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/ja/epson/compatible-projectors/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/compatible-projectors/"/>
@@ -9570,7 +9569,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/ko/epson/compatible-projectors/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/compatible-projectors/"/>
@@ -9921,7 +9920,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/nb/epson/compatible-projectors/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/compatible-projectors/"/>
@@ -10272,7 +10271,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/nl/epson/compatible-projectors/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/compatible-projectors/"/>
@@ -10623,7 +10622,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/pl/epson/compatible-projectors/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/compatible-projectors/"/>
@@ -10974,7 +10973,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/pt-br/epson/compatible-projectors/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/compatible-projectors/"/>
@@ -11325,7 +11324,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/pt/epson/compatible-projectors/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/compatible-projectors/"/>
@@ -11676,7 +11675,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/ro/epson/compatible-projectors/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/compatible-projectors/"/>
@@ -12027,7 +12026,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/ru/epson/compatible-projectors/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/compatible-projectors/"/>
@@ -12378,7 +12377,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/sv/epson/compatible-projectors/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/compatible-projectors/"/>
@@ -12729,7 +12728,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/th/epson/compatible-projectors/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/compatible-projectors/"/>
@@ -13080,7 +13079,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/tr/epson/compatible-projectors/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/compatible-projectors/"/>
@@ -13431,7 +13430,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/uk/epson/compatible-projectors/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/compatible-projectors/"/>
@@ -13782,7 +13781,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/vi/epson/compatible-projectors/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/compatible-projectors/"/>
@@ -14133,7 +14132,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/zh-hans/epson/compatible-projectors/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/compatible-projectors/"/>
@@ -14484,7 +14483,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/zh-hant/epson/compatible-projectors/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/compatible-projectors/"/>
