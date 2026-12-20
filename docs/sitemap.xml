@@ -220,7 +220,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/epson/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/"/>
@@ -1534,7 +1534,7 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/epson/compatible-projectors/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projectorpilot.com/ar/epson/compatible-projectors/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://projectorpilot.com/cs/epson/compatible-projectors/"/>
@@ -1674,10 +1674,23 @@
   </url>
   <url>
     <loc>https://projectorpilot.com/epson/iprojection-alternative/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/iprojection-alternative/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://projectorpilot.com/epson/iprojection-alternative/"/>
   </url>
+  <url>
+    <loc>https://projectorpilot.com/epson/ls12000-qb1000-control/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/ls12000-qb1000-control/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://projectorpilot.com/epson/ls12000-qb1000-control/"/>
+  </url>
+  <url>
+    <loc>https://projectorpilot.com/epson/home-cinema-5050ub-app/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://projectorpilot.com/epson/home-cinema-5050ub-app/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://projectorpilot.com/epson/home-cinema-5050ub-app/"/>
+  </url>
+
   <url>
     <loc>https://projectorpilot.com/epson/pjlink/</loc>
     <lastmod>2026-12-07</lastmod>

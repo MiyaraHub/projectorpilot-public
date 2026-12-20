@@ -77,7 +77,10 @@ The control app your Epson projector always deserved.
 Power, input, the full picture menu, motorized lens shift, focus and zoom, one-tap Scenes, and real home automation - for Epson and PJLink projectors, straight from your phone. No ads. No subscription. No cloud account.
 29 languages
 Android · iOS · Windows · macOS
-One-time purchase
+Free basic control
+Pro $9.99
+Home Automation $2.99
+Bundle $11.99
 Works on your network
 ESC/VP21 PJLink Web Control Home Assistant Hubitat Webhooks
 Google Play, App Store and Microsoft Store →
@@ -143,12 +146,52 @@ Dashboard
 Remote
 Lens
 Home Assistant
+Pricing
+Buy it once. No subscription, no ads.
+Basic control is free. Everything else is a one-time in-app purchase, with a reference price in US dollars and the store showing your regional price.
+Free
+Add a projector, power, input switching, live status and the on-screen remote basics.
+Pro - $9.99
+Scenes, multiple projectors, full picture control, lens and geometry, maintenance and insights, widgets and test patterns.
+Home Automation - $2.99
+Home Assistant, Hubitat and webhooks.
+Bundle - $11.99
+Pro and Home Automation together, at a saving over buying the two separately.
+See Free vs Pro in full →
+Compatible projectors
+Epson models Projector Pilot has a profile for
+US and EU names side by side. The QB1000 and the 4040 were tested on real projectors; the rest use the same network protocols and show what your projector reports.
+Epson model families with a profile in Projector Pilot, US and EU names side by side US name EU name Support Lens controls in the app
+Pro Cinema QB1000 EH-QB1000 Tested on a real projector Lens shift, focus, zoom and saved positions
+Pro Cinema LS12000 EH-LS12000 Profile in the app Lens shift, focus, zoom and saved positions
+Home Cinema LS11000 EH-LS11000 Profile in the app Lens shift, focus, zoom and saved positions
+Home Cinema LS500 EH-LS500 Profile in the app No lens tab
+Pro Cinema 6050UB EH-TW9400 Profile in the app Lens shift, focus, zoom and saved positions
+Pro Cinema 6040UB EH-TW9300 Profile in the app Lens shift, focus, zoom and saved positions
+Home Cinema 5050UB EH-TW8400 Profile in the app Lens shift, focus, zoom and saved positions
+Home Cinema 5040UB EH-TW8300 Profile in the app Lens shift, focus, zoom and saved positions
+Home Cinema 4010 / 4050 EH-TW7400 Profile in the app Lens shift, focus, zoom and saved positions
+Home Cinema 4040 / Pro Cinema 4040 EH-TW7300 Tested on a real projector Lens shift, focus and zoom
+Home Cinema 3800 EH-TW7100 Profile in the app No lens tab
+Pro Cinema 6030UB EH-TW9200 Profile in the app No lens tab
+Home Cinema 5030UB EH-TW8200 Profile in the app No lens tab
+Home Cinema 8700UB EH-TW5800 Profile in the app No lens tab
+Home Cinema 8350 EH-TW3600 Profile in the app No lens tab
+Home Cinema 5010 EH-TW9000 Profile in the app No lens tab
+Home Cinema 3010 EH-TW5900 Profile in the app No lens tab
+Home Cinema 3020 EH-TW6100 Profile in the app No lens tab
+These models have no network control port the app can use, so it cannot reach them: Home Cinema 3200, 2350, 2250, 2150, 2100 and LS800. Any other projector that answers PJLink works even when it is not listed.
+Full compatibility details →
 FAQ
 Questions people ask first
 Is Projector Pilot made by Epson?
 No. Projector Pilot is an independent app by MiyaraHub Technologies LLC. It is not affiliated with, endorsed by, or sponsored by Epson, the PJLink standards body, Home Assistant or Hubitat. Those names are trademarks of their respective owners and appear here only to describe which projectors and smart-home systems the app works with.
 Which projectors does Projector Pilot support?
 Epson projectors over ESC/VP21 and Web Control, and any PJLink projector. The app uses whichever the projector answers on, so a PJLink-only projector is an ordinary supported device.
+How much does Projector Pilot cost?
+Basic control is free. Pro is $9.99, Home Automation is $2.99 and the Pro plus Home Automation bundle is $11.99, each a one-time in-app purchase. No subscription, no ads. These are reference prices and the store shows the price for your region.
+Does Projector Pilot work with the Epson LS12000, QB1000, 5050UB, 4040 and TW7300?
+Yes. The QB1000 and the Home Cinema and Pro Cinema 4040 (TW7300) were tested on real projectors. The LS12000, LS11000, 5050UB, 6050UB and other listed families have profiles in the app and use the same network protocols. Models with no network control port, such as the Home Cinema 3200 and LS800, cannot be reached.
 Is Projector Pilot a subscription?
 No. Basic control is free, and Pro, Home Automation and the bundle are one-time purchases. No subscription, no ads.
 Does Projector Pilot need an account or the cloud?
@@ -161,7 +204,7 @@ Google Play
 App Store - iPhone, iPad and Mac
 Microsoft Store
 Open the full user guide → · See Free vs Pro →
-Last updated December 7, 2026
+Last updated December 20, 2026
 
 ## Epson-Compatible Projector Remote: Supported Models - Projector Pilot
 https://projectorpilot.com/epson/compatible-projectors/
@@ -186,13 +229,18 @@ Same protocols
 Models that use the same protocols
 These use the same network protocols as the tested projectors. They have not each been tested in our lab, so what you see depends on what your projector reports.
 Projector Lens Network control What to expect
-Pro Cinema LS12000, LS9000 Motorized lens with memory PJLink, Web Control Same network architecture as the tested QB1000
+Pro Cinema LS12000 Motorized lens with memory PJLink, Web Control Same network architecture as the tested QB1000
 Home Cinema LS11000, 5050UB, 4010 Motorized lens with memory PJLink, Web Control Lens, picture and HDR controls appear when the projector reports them
-Home Cinema 3800, 3200, 2350 Manual lens PJLink, Web Control No lens tab; power, input, picture and color mode work
+Home Cinema 3800 Manual lens PJLink, Web Control No lens tab; power, input, picture and color mode work
 EB-PU2220B, EB-PU2120W, EB-PU2010B/W, EB-L770U Interchangeable motorized lens PJLink, Web Control, Web API Installation line; lens controls depend on the fitted lens
 EB-L730U, EB-L260F, EB-L265F, EB-L210W, EB-810E, EB-815E Fixed lens PJLink, Web Control No lens controls; power, input, mute and picture
 EB-U50, EB-W50, EB-X50, EB-L630U, EB-L530U Manual lens PJLink, Web Control Portable and business line
 EV-110, EV-115 Fixed ultra-short-throw PJLink PJLink only: power, input, mute and status
+No network control
+Models Projector Pilot cannot reach
+These models have no network control port the app can use, so no network app can control them. Projector Pilot says so instead of pretending to connect.
+Projector Network control
+Home Cinema 3200, 2350, 2250, 2150, 2100, LS800 No network control
 Before you connect
 Turn network control on
 Put the phone and projector on the same network.
@@ -202,7 +250,7 @@ Setup steps are in Getting Started and Help & FAQ. Using a JVC projector instead
 Independent app
 Not affiliated with Epson
 Projector Pilot is an independent app by MiyaraHub Technologies LLC. It is compatible with Epson and PJLink projectors but is not affiliated with, endorsed by, or sponsored by Epson. Epson and PJLink are trademarks of their respective owners, named only to describe which projectors the app works with.
-Last updated December 7, 2026
+Last updated December 20, 2026
 
 ## User Guide for Epson & PJLink Projectors - Projector Pilot
 https://projectorpilot.com/epson/guide/
@@ -1677,16 +1725,57 @@ Pricing
 Full user guide
 Last updated December 7, 2026
 
-## Epson iProjection Alternative: A Network Remote for Your Projector
+## Epson Home Cinema 5050UB Remote App
+https://projectorpilot.com/epson/home-cinema-5050ub-app/
+
+Epson Home Cinema 5050UB Remote App
+Home › Home Cinema 5050UB app
+Guide
+A remote app for the Epson Home Cinema 5050UB
+Projector Pilot controls the Epson Home Cinema 5050UB, 6050UB, 4010 and 4040 over your network: power, input, the picture menu, lens controls where the projector reports them, Scenes and Home Assistant.
+Home Cinema and Pro Cinema models with a profile
+US name EU name Support Lens controls in the app
+Pro Cinema 6050UB EH-TW9400 Profile in the app Lens shift, focus, zoom and saved positions
+Pro Cinema 6040UB EH-TW9300 Profile in the app Lens shift, focus, zoom and saved positions
+Home Cinema 5050UB EH-TW8400 Profile in the app Lens shift, focus, zoom and saved positions
+Home Cinema 5040UB EH-TW8300 Profile in the app Lens shift, focus, zoom and saved positions
+Home Cinema 4010 / 4050 EH-TW7400 Profile in the app Lens shift, focus, zoom and saved positions
+Home Cinema 4040 / Pro Cinema 4040 EH-TW7300 Tested on a real projector Lens shift, focus and zoom
+On these projectors the app offers the remote, the picture menu, lens controls where the projector reports them and Scenes. See every family in the model table.
+Is there an app for the Epson Home Cinema 5050UB?
+Yes. Projector Pilot has a profile for the Home Cinema 5050UB (EH-TW8400) and controls power, input, the picture menu and, where the projector reports it, the motorized lens with memories. The 5050UB has a profile in the app and has not been tested in our lab.
+Does it work with the 6050UB, 4010 and 4040?
+The 6050UB (EH-TW9400) and 4010 (EH-TW7400) have profiles in the app. The Home Cinema and Pro Cinema 4040 (EH-TW7300) was tested on a real projector and shows the lens, dynamic range and input list it answers. See the table above for the US and EU names.
+Which Home Cinema models cannot be controlled?
+Models with no network control port, such as the Home Cinema 3200, 2350, 2250, 2150 and 2100, cannot be reached by any network app. Projector Pilot says so instead of pretending to connect.
+What does it cost?
+Basic control is free. Pro is $9.99, Home Automation is $2.99 and the bundle is $11.99, all one-time purchases with no subscription. See Pricing.
+Last updated December 20, 2026
+
+## Epson iProjection Alternative: Remote and Lens Control
 https://projectorpilot.com/epson/iprojection-alternative/
 
-Epson iProjection Alternative: A Network Remote for Your Projector
+Epson iProjection Alternative: Remote and Lens Control
 Home › iProjection alternative
 Compare
 An Epson iProjection alternative
-Projector Pilot controls an Epson projector from your phone: power, inputs, the full picture menu, the motorized lens and Scenes. It does not mirror or cast your screen, so it complements a projection app rather than replacing it.
+iProjection sends your screen to an Epson projector. Projector Pilot controls the projector itself: power, inputs, the picture menu, the motorized lens and Scenes. It does not mirror, so the two work well together.
+Epson iProjection and Projector Pilot, side by side
+The iProjection column comes from Epson's own app listings. Where those do not describe a feature, the table says so instead of guessing.
+Feature Epson iProjection Projector Pilot
+Mirror or cast your phone screen Yes No
+Show documents and photos wirelessly Yes No
+Moderator: show several devices at once Yes, up to four shown and 50 connected No
+On-screen projector remote Yes, a Projector Remote Yes, a full remote with D-pad, menu, source and screen blank
+Motorized lens shift, focus and zoom Not described in Epson's listing Yes, on models with a motorized lens
+Full picture menu read back from the projector Not described in Epson's listing Yes, each control on the projector's own scale
+One-tap Scenes Not described in Epson's listing Yes, with Pro
+Home Assistant, Hubitat and webhooks Not described in Epson's listing Yes, with the Home Automation add-on
+Non-Epson PJLink projectors Epson projectors Yes, over PJLink
+Cloud Not described in Epson's listing No cloud relay: the app talks to the projector on your network
+Use both: iProjection to send a screen, Projector Pilot to run the projector. Epson names appear only to say which app does what; Projector Pilot is not made by Epson.
 Is Projector Pilot an iProjection alternative?
-For controlling the projector, yes. It reaches the projector over your network and gives you the remote, the picture menu, lens shift, focus and zoom with lens memories, and one-tap Scenes.
+For controlling the projector, yes. It reaches the projector over your network and gives you the remote, the picture menu, lens shift, focus and zoom with saved positions, and one-tap Scenes.
 For sending your phone screen to the projector, no. There is no mirroring or casting code in the app, and Projector Pilot does not claim otherwise.
 What does Projector Pilot do that a projection app does not?
 It reads every value back from the projector, so the figure on screen is the one the hardware kept. A control the projector does not support is hidden, not faked.
@@ -1696,8 +1785,35 @@ Check three things. The phone and projector must be on the same network and subn
 Then work through Troubleshooting. The app speaks Epson's ESC/VP21 on port 3629, PJLink on port 4352 and Web Control on port 80, and uses whichever answers.
 Which projectors does it work with?
 It ships profiles for 24 Epson model families and still asks the projector what it supports. A projector that speaks PJLink or Epson Web Control works even if its model is not listed.
-See Compatible Projectors for the list.
-Last updated December 7, 2026
+See the model table and Compatible Projectors for the list.
+How much does Projector Pilot cost?
+Basic control is free. Pro is $9.99, Home Automation is $2.99 and the bundle is $11.99, each a one-time purchase with no subscription. See Pricing.
+Last updated December 20, 2026
+
+## Epson LS12000 and QB1000 Control App
+https://projectorpilot.com/epson/ls12000-qb1000-control/
+
+Epson LS12000 and QB1000 Control App
+Home › LS12000 and QB1000 control
+Guide
+Control an Epson LS12000 or QB1000 from your phone
+Projector Pilot controls the Epson LS12000, LS11000 and QB1000 over your network: motorized lens shift, focus, zoom and memories, the full picture menu, one-tap Scenes and Home Assistant.
+The laser flagships Projector Pilot controls
+US name EU name Support Lens controls in the app
+Pro Cinema QB1000 EH-QB1000 Tested on a real projector Lens shift, focus, zoom and saved positions
+Pro Cinema LS12000 EH-LS12000 Profile in the app Lens shift, focus, zoom and saved positions
+Home Cinema LS11000 EH-LS11000 Profile in the app Lens shift, focus, zoom and saved positions
+What the app offers on these projectors: lens shift, focus, zoom and memories, the full picture menu, HDR and BT.2020 readouts kept separate, one-tap Scenes and Home Assistant. Every value is read back from the projector.
+See every supported family in the model table.
+Does Projector Pilot control the Epson LS12000 and QB1000?
+Yes. Both are laser projectors on the same network architecture. The QB1000 was tested on a real projector; the LS12000 has a profile in the app and uses the same protocols, so what you see is what your projector reports.
+Can I save and recall lens positions from my phone?
+Yes, on projectors whose lens memory the app can reach. Lens shift, focus and zoom move from a precise pad with a step size you choose, and you save and recall memories in the lens screen. A position the projector cannot confirm is never shown as a lock.
+How does the app talk to the projector?
+Over your network, on ESC/VP21 (port 3629), PJLink (port 4352) and Web Control (port 80), using whichever answers. Turn network control on in the projector's own menu, keep the phone and projector on the same subnet, and set standby to keep network control on.
+What does it cost?
+Basic control is free. Lens, geometry, the full picture menu and Scenes are in Pro at $9.99, Home Automation is $2.99 and the bundle is $11.99, all one-time purchases. See Pricing.
+Last updated December 20, 2026
 
 ## What Is PJLink? Projector Network Control Explained
 https://projectorpilot.com/epson/pjlink/

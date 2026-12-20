@@ -3,8 +3,8 @@
     epson: {
       name: "Epson",
       locales: true,
-      english: ["guide/troubleshooting/", "iprojection-alternative/", "pjlink/", "smart-home/", "web-control-password/"],
-      pages: ["", "compatible-projectors/", "guide/", "guide/dashboard/", "guide/getting-started/", "guide/home-assistant-dashboard/", "guide/home-automation/", "guide/languages/", "guide/lens/", "guide/maintenance/", "guide/picture/", "guide/remote/", "guide/scenes/", "guide/settings/", "guide/troubleshooting/", "help/", "highlights/", "iprojection-alternative/", "pjlink/", "pricing/", "smart-home/", "web-control-password/"]
+      english: ["guide/troubleshooting/", "home-cinema-5050ub-app/", "iprojection-alternative/", "ls12000-qb1000-control/", "pjlink/", "smart-home/", "web-control-password/"],
+      pages: ["", "compatible-projectors/", "guide/", "guide/dashboard/", "guide/getting-started/", "guide/home-assistant-dashboard/", "guide/home-automation/", "guide/languages/", "guide/lens/", "guide/maintenance/", "guide/picture/", "guide/remote/", "guide/scenes/", "guide/settings/", "guide/troubleshooting/", "help/", "highlights/", "home-cinema-5050ub-app/", "iprojection-alternative/", "ls12000-qb1000-control/", "pjlink/", "pricing/", "smart-home/", "web-control-password/"]
     },
     jvc: {
       name: "JVC D-ILA",
